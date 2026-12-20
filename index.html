@@ -1,16 +1,10 @@
 <!doctype html>
-<!-- 웃자 회비 WEB-v1.5.2 | 전월 마감 · 회비 상계 · 대상월별 이력 --><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>웃자 회비</title>
+<!-- 웃자 회비 WEB-v1.6 | 전월 마감 · 회비 상계 · 대상월별 이력 --><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>웃자 회비</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 <style>
-/* 네이버 나눔스퀘어 네오 */
-@font-face{font-family:NanumSquareNeo;src:url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-aLt.woff2') format('woff2');font-style:normal;font-weight:300;font-display:swap}
-@font-face{font-family:NanumSquareNeo;src:url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-bRg.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:NanumSquareNeo;src:url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-cBd.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
-@font-face{font-family:NanumSquareNeo;src:url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-dEb.woff2') format('woff2');font-style:normal;font-weight:800;font-display:swap}
-@font-face{font-family:NanumSquareNeo;src:url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-eHv.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap}
-
-*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#182b47;font:15px/1.5 NanumSquareNeo,Arial,'Malgun Gothic',sans-serif;letter-spacing:-.3px;--a:#223f70;--p:#eaf1fc;--r:#b3342c}main,header{max-width:1340px;margin:auto;padding:0 3.7%}header,.row,nav,.brand,.split,section,footer,.line,.bar{display:flex;align-items:center;gap:12px}header{min-height:66px;gap:3vw}.brand{font-size:22px;font-weight:900;gap:10px;white-space:nowrap}.face{position:relative;width:35px;height:35px;background:var(--a);border-radius:50%}.face:before{content:'';position:absolute;top:10px;left:11px;width:3px;height:4px;background:white;box-shadow:10px 0 white;border-radius:4px}.face:after{content:'';position:absolute;bottom:8px;left:9px;width:13px;height:6px;border:2px solid white;border-radius:0 0 16px 16px;border-top:none}nav button{border:none;border-radius:0;height:65px;color:#59667a}nav .on{border-bottom:3px solid var(--a);color:var(--a)}main{margin:16px auto 36px}.row{justify-content:space-between;flex-wrap:wrap}.bar{flex-wrap:wrap}.end{margin-left:auto}small,footer{font-size:13px;color:#59667a}strong{font-size:21px}button,input,select,textarea{font:inherit;border-radius:8px;border:1px solid #d4dce8;background:white;color:inherit;max-width:100%;padding:8px 11px}button{cursor:pointer;font-size:14px;font-weight:900;white-space:nowrap;min-height:36px}button:hover{filter:brightness(.96)}button:disabled{opacity:.45;cursor:default}.plain{border:0;background:transparent;padding:5px}.primary,.switch .on{background:var(--a);color:white;border-color:var(--a)}article,section,.white{background:white}article,section{border-radius:17px;margin:14px 0;overflow:hidden}article{padding:17px 23px}section{gap:0}section>div{padding:16px 26px;flex:1}section>div:first-child{background:var(--a);color:white}section>div:nth-child(3){border-left:1px solid #18202e18}section small{color:inherit;opacity:.87}h1{font-size:clamp(21px,2.35vw,31px);margin:4px 0;letter-spacing:-.8px}h2{font-size:19px;margin:0}aside{display:flex;align-items:center;flex-wrap:wrap;background:var(--p);border-radius:9px;padding:6px 15px;gap:14px 3vw;margin:12px 0;font-size:14px}aside b{color:var(--a)}.switch{display:flex;background:#f1f3f6;padding:3px;border-radius:10px}.switch button{border:none;background:transparent;padding:5px 16px;min-height:30px;font-size:13px}.scroll{overflow:auto;max-height:62vh;margin:12px 0}table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:6px 9px;height:35px;border-bottom:1px solid #e9eef4;background:white}th{background:#f5f6f8;color:#526075;font-size:13px;position:sticky;top:0;z-index:2}td.num{text-align:right}.grid td,.grid th{padding:5px 6px}.grid td:nth-child(4){border-right:1px solid #dbe1ee}.grid td:nth-child(n+5){min-width:44px}.grid :is(th,td):first-child{position:sticky;left:0;min-width:82px;max-width:82px;overflow:hidden;text-overflow:ellipsis;z-index:1}.grid :is(th,td):nth-child(2){position:sticky;left:82px;z-index:1}.grid th:nth-child(-n+2){z-index:3}.soft{background:var(--p)}.tick,.blank,.part{display:inline-grid;place-items:center;width:22px;height:22px;background:var(--a);border-radius:7px;font:900 16px NanumSquareNeo,Arial;color:white}.blank,.part{border:1px solid #e39b91;background:#fff8f6;color:var(--r)}.due{color:var(--r);font-weight:900}.blue{color:#2461b1}.future{color:#adb7c5;background:#f6f8fc!important}footer{justify-content:space-between;flex-wrap:wrap}.split{gap:16px;align-items:stretch}.split article{flex:1;margin:0}.split article+article{flex:1.5}.line{margin-top:10px;font-size:14px;overflow-wrap:anywhere}.line b{margin-left:auto;white-space:nowrap}.total{border-top:1px solid #dce4ee;padding-top:10px;font-weight:900;color:var(--a)}dialog,.login{width:min(94%,540px);padding:28px;border:0;border-radius:20px;color:inherit;margin:auto}dialog::backdrop{background:#12223b66}.login{max-width:410px;margin:12vh auto}label{display:grid;gap:6px;margin:16px 0;font-weight:900}input,select,textarea{font-size:14px;font-weight:400;min-height:38px;min-width:0}textarea{width:100%;min-height:148px;margin:12px 0}#msg:not(:empty),.warn{background:#fff2dc;color:#833b0f;padding:12px;border-radius:9px;margin:10px auto;white-space:pre-line;overflow-wrap:anywhere}#msg:not(:empty){position:sticky;top:4px;z-index:6;max-width:960px;box-shadow:0 2px 15px #15284516}#msg.ok:not(:empty){background:#e0f4ef;color:#11634b}.full{width:100%}.muted{color:#66748b}.stack{display:grid;gap:10px}.six{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wrap{white-space:normal;min-width:110px;overflow-wrap:anywhere}.year{font-size:21px;font-weight:900;border:0;background:transparent;padding:2px}details{margin:14px 0}summary{cursor:pointer;font-weight:900}#busy{position:fixed;inset:0;background:#edf2fa88;z-index:20;text-align:center;padding-top:35vh;font-weight:900;cursor:wait}#busy span{background:white;padding:15px 24px;border-radius:10px}
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#182b47;font:15px/1.5 Pretendard,Arial,'Malgun Gothic',sans-serif;letter-spacing:-.3px;--a:#223f70;--p:#eaf1fc;--r:#b3342c}main,header{max-width:1340px;margin:auto;padding:0 3.7%}header,.row,nav,.brand,.split,section,footer,.line,.bar{display:flex;align-items:center;gap:12px}header{min-height:66px;gap:3vw}.brand{font-size:22px;font-weight:700;gap:10px;white-space:nowrap}.face{position:relative;width:35px;height:35px;background:var(--a);border-radius:50%}.face:before{content:'';position:absolute;top:10px;left:11px;width:3px;height:4px;background:white;box-shadow:10px 0 white;border-radius:4px}.face:after{content:'';position:absolute;bottom:8px;left:9px;width:13px;height:6px;border:2px solid white;border-radius:0 0 16px 16px;border-top:none}nav button{border:none;border-radius:0;height:65px;color:#59667a}nav .on{border-bottom:3px solid var(--a);color:var(--a)}main{margin:16px auto 36px}.row{justify-content:space-between;flex-wrap:wrap}.bar{flex-wrap:wrap}.end{margin-left:auto}small,footer{font-size:13px;color:#59667a}strong{font-size:21px}button,input,select,textarea{font:inherit;border-radius:8px;border:1px solid #d4dce8;background:white;color:inherit;max-width:100%;padding:8px 11px}button{cursor:pointer;font-size:14px;font-weight:700;white-space:nowrap;min-height:36px}button:hover{filter:brightness(.96)}button:disabled{opacity:.45;cursor:default}.plain{border:0;background:transparent;padding:5px}.primary,.switch .on{background:var(--a);color:white;border-color:var(--a)}article,section,.white{background:white}article,section{border-radius:17px;margin:14px 0;overflow:hidden}article{padding:17px 23px}section{gap:0}section>div{padding:16px 26px;flex:1}section>div:first-child{background:var(--a);color:white}section>div:nth-child(3){border-left:1px solid #18202e18}section small{color:inherit;opacity:.87}h1{font-size:clamp(21px,2.35vw,31px);margin:4px 0;letter-spacing:-.8px}h2{font-size:19px;margin:0}aside{display:flex;align-items:center;flex-wrap:wrap;background:var(--p);border-radius:9px;padding:6px 15px;gap:14px 3vw;margin:12px 0;font-size:14px}aside b{color:var(--a)}.switch{display:flex;background:#f1f3f6;padding:3px;border-radius:10px}.switch button{border:none;background:transparent;padding:5px 16px;min-height:30px;font-size:13px}.scroll{overflow:auto;max-height:62vh;margin:12px 0}table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:6px 9px;height:35px;border-bottom:1px solid #e9eef4;background:white}th{background:#f5f6f8;color:#526075;font-size:13px;position:sticky;top:0;z-index:2}td.num{text-align:right}.grid td,.grid th{padding:5px 6px}.grid td:nth-child(4){border-right:1px solid #dbe1ee}.grid td:nth-child(n+5){min-width:44px}.grid :is(th,td):first-child{position:sticky;left:0;min-width:82px;max-width:82px;overflow:hidden;text-overflow:ellipsis;z-index:1}.grid :is(th,td):nth-child(2){position:sticky;left:82px;z-index:1}.grid th:nth-child(-n+2){z-index:3}.soft{background:var(--p)}.tick,.blank,.part{display:inline-grid;place-items:center;width:22px;height:22px;background:var(--a);border-radius:7px;font:700 16px Pretendard,Arial;color:white}.blank,.part{border:1px solid #e39b91;background:#fff8f6;color:var(--r)}.due{color:var(--r);font-weight:700}.blue{color:#2461b1}.future{color:#adb7c5;background:#f6f8fc!important}footer{justify-content:space-between;flex-wrap:wrap}.split{gap:16px;align-items:stretch}.split article{flex:1;margin:0}.split article+article{flex:1.5}.line{margin-top:10px;font-size:14px;overflow-wrap:anywhere}.line b{margin-left:auto;white-space:nowrap}.total{border-top:1px solid #dce4ee;padding-top:10px;font-weight:700;color:var(--a)}dialog,.login{width:min(94%,540px);padding:28px;border:0;border-radius:20px;color:inherit;margin:auto}dialog::backdrop{background:#12223b66}.login{max-width:410px;margin:12vh auto}label{display:grid;gap:6px;margin:16px 0;font-weight:700}input,select,textarea{font-size:14px;font-weight:400;min-height:38px;min-width:0}textarea{width:100%;min-height:148px;margin:12px 0}#msg:not(:empty),.warn{background:#fff2dc;color:#833b0f;padding:12px;border-radius:9px;margin:10px auto;white-space:pre-line;overflow-wrap:anywhere}#msg:not(:empty){position:sticky;top:4px;z-index:6;max-width:960px;box-shadow:0 2px 15px #15284516}#msg.ok:not(:empty){background:#e0f4ef;color:#11634b}.full{width:100%}.muted{color:#66748b}.stack{display:grid;gap:10px}.six{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wrap{white-space:normal;min-width:110px;overflow-wrap:anywhere}.year{font-size:21px;font-weight:700;border:0;background:transparent;padding:2px}details{margin:14px 0}summary{cursor:pointer;font-weight:700}#busy{position:fixed;inset:0;background:#edf2fa88;z-index:20;text-align:center;padding-top:35vh;font-weight:700;cursor:wait}#busy span{background:white;padding:15px 24px;border-radius:10px}
 @media(max-width:850px){main,header{padding:0 12px}header{flex-wrap:wrap;gap:6px;padding-top:10px;padding-bottom:8px}nav{order:3;width:100%}nav button{height:40px}section{flex-wrap:wrap}section>div{padding:12px}section>div:first-child{flex-basis:100%}section small{font-size:11px}h1{font-size:19px}section>div:first-child h1{font-size:26px}article{padding:14px 12px}.split{display:grid;gap:12px}.bar{gap:6px}.brand{font-size:19px}.six{grid-template-columns:1fr 1fr}aside{gap:6px 16px}header small{font-size:12px}.row{gap:8px}.grid td{min-width:47px}dialog{padding:18px}.year{font-size:18px}footer{font-size:12px}.scroll{margin:10px 0}.login{padding:22px}.line{flex-wrap:wrap}}
-#preview .review td{background:#fff5e4;border-bottom-color:#f1d5a7}#preview .review td:first-child{border-left:4px solid #d97b14;color:#894306;font-weight:900}#preview .review select:invalid{border:2px solid #c4781a}#preview .scroll{max-height:52vh}#preview td:first-child{position:sticky;left:0;font-weight:900}#preview th:first-child{left:0;z-index:3}#preview .done td:first-child{color:#12664f}#preview select{max-width:200px}#preview .review td:nth-child(2),#preview .review td:nth-child(3){font-weight:900}#preview .review td:first-child{box-shadow:inset 4px 0 #d97b14;border-left:0}#preview .review select:invalid{color:#853e02;font-weight:900}#preview .review select option{color:#182b47}.types{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.types span{background:var(--p);padding:5px 10px;border-radius:8px}.bar select{max-width:100%}#preview details[open] summary{margin-bottom:10px}.reviewhead{color:#8e460c}.grouphead{margin:20px 0 8px;font-size:16px}
+#preview .review td{background:#fff5e4;border-bottom-color:#f1d5a7}#preview .review td:first-child{border-left:4px solid #d97b14;color:#894306;font-weight:700}#preview .review select:invalid{border:2px solid #c4781a}#preview .scroll{max-height:52vh}#preview td:first-child{position:sticky;left:0;font-weight:700}#preview th:first-child{left:0;z-index:3}#preview .done td:first-child{color:#12664f}#preview select{max-width:200px}#preview .review td:nth-child(2),#preview .review td:nth-child(3){font-weight:700}#preview .review td:first-child{box-shadow:inset 4px 0 #d97b14;border-left:0}#preview .review select:invalid{color:#853e02;font-weight:700}#preview .review select option{color:#182b47}.types{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.types span{background:var(--p);padding:5px 10px;border-radius:8px}.bar select{max-width:100%}#preview details[open] summary{margin-bottom:10px}.reviewhead{color:#8e460c}.grouphead{margin:20px 0 8px;font-size:16px}
 button[data-act="split"]{font-size:12px;padding:2px 4px;height:auto;color:#536781}
 #parts{margin:12px 0 4px}
 #parts .split-entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,35%) auto;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid #e0e6ef}
@@ -32,18 +26,34 @@ table :is(th,td,td.num,select,input){text-align:center}
 .offset-fields :is(input,select){display:block;width:100%}
 .offset-summary{display:block;text-align:right;margin-top:3px;color:#536781}
 button[data-act="offset"]{font-size:12px;padding:2px 4px;color:#536781;min-height:26px}
-.spending strong{font-size:inherit;line-height:inherit;font-weight:900}
-html{font-family:NanumSquareNeo,"Malgun Gothic",Arial,sans-serif}
-body,button,input,select,textarea,dialog{font-family:NanumSquareNeo,"Malgun Gothic",Arial,sans-serif}
+.spending strong{font-size:inherit;line-height:inherit;font-weight:700}
+html{font-family:Pretendard,"Malgun Gothic",Arial,sans-serif}
+body,button,input,select,textarea,dialog{font-family:Pretendard,"Malgun Gothic",Arial,sans-serif}
 
-body,dialog,input,select,textarea,option{-webkit-text-stroke:.16px currentColor}
-b,strong,h1,h2,th,.year,button,summary,label,.brand,.due,.total{font-weight:900;-webkit-text-stroke:0}
-.year option{font-size:20px;font-weight:400;-webkit-text-stroke:.16px currentColor}
+body,dialog,input,select,textarea,option{font-weight:400}
+b,strong,h1,h2,th,.year,button,summary,label,.brand,.due,.total{font-weight:700}
+.year option{font-size:20px;font-weight:400}
 .history-years{justify-content:center;flex-wrap:nowrap;margin:14px auto 6px;gap:10px}
 .history-years button{width:36px}
 .history-years button:disabled{opacity:.3}
 .history-years select{text-align:center}
 @media(max-width:850px){.year option{font-size:17px}}
+header{gap:clamp(8px,1.6vw,24px);flex-wrap:wrap}
+nav{gap:4px}nav button{padding-inline:10px}
+label.check-option{display:inline-flex;font-size:14px;align-items:center;gap:6px;margin:8px 0;white-space:nowrap}
+.check-option input[type=checkbox]{min-height:0;width:16px;height:16px;margin:0;accent-color:#223f70}
+#list table{table-layout:fixed}
+#list :is(td,th){white-space:normal;word-break:keep-all;overflow-wrap:anywhere;min-width:0;padding:7px 4px;text-align:center}
+#list th:first-child{width:12%}#list th:nth-child(8){width:21%}#list th:nth-child(9){width:11%}
+#list button{padding:4px 8px}
+@media(max-width:950px){
+ nav{width:100%;order:5;display:grid;grid-template-columns:repeat(4,1fr)}
+ nav button{height:auto;padding:6px 2px;white-space:normal;word-break:keep-all;font-size:13px}
+ #list table,#list tbody{display:block}#list thead{display:none}
+ #list tr{display:grid;grid-template-columns:1fr 1fr;border:1px solid #dbe1ee;border-radius:8px;margin-bottom:10px;overflow:hidden}
+ #list td{height:auto}#list td:is(:nth-child(5),:nth-child(8),:nth-child(9),[colspan]){grid-column:1/-1}
+ #list td:not([colspan])::before{content:attr(data-label);display:block;color:#59667a;font-size:12px}
+}
 </style></head>
 <body><div id="top" class="white"></div><main><div id="msg" role="status"></div><div id="app"></div></main><dialog id="pop"></dialog><div hidden id="busy"><span>처리 중…</span></div>
 <script>
@@ -58,19 +68,55 @@ async function run(fn){if(working)return;working=true;$('busy').hidden=false;not
 async function request(path,data,auth=false){
  let r;try{r=await fetch(base+path,{method:'POST',headers:{apikey:key,'Content-Type':'application/json',...(auth?{Authorization:'Bearer '+session.access_token}:{})},body:JSON.stringify(data),signal:AbortSignal.timeout(35000)})}catch{throw Error('연결이 지연되거나 실패했습니다. 저장 중이었다면 새로고침으로 반영 여부를 확인하세요.')}
  const v=await r.json().catch(()=>null);if(r.ok&&v===null&&!path.includes('logout'))throw Error('응답 확인 실패. 새로고침 후 확인해 주세요.');
- if(!r.ok){let m=v?.message||v?.msg||v?.error_description||r.status;throw Error(r.status===401?'인증을 확인하고 다시 로그인하세요.':v?.code==='23505'?'이미 등록된 거래, 이름 또는 멤버 연결입니다. 새로고침 후 확인하세요.':v?.code==='PGRST202'?'추가 SQL v1.1 실행 여부를 확인하세요.':m==='Invalid login credentials'?'이메일 또는 비밀번호를 확인하세요.':String(m))}return v
+ if(!r.ok){let m=v?.message||v?.msg||v?.error_description||r.status;throw Object.assign(Error(r.status===401?'인증을 확인하고 다시 로그인하세요.':v?.code==='23505'?'이미 등록된 거래, 이름 또는 멤버 연결입니다. 새로고침 후 확인하세요.':v?.code==='PGRST202'?'추가 SQL v1.1 실행 여부를 확인하세요.':m==='Invalid login credentials'?'이메일 또는 비밀번호를 확인하세요.':String(m)),{status:r.status})}return v
+}
+const authKey='utja:'+base+':session';
+let remember=false;
+function stored(){
+ try{const v=JSON.parse(localStorage.getItem(authKey));return v?.access_token&&v.refresh_token?v:null}catch{return null}
+}
+function keep(v,group=crypto.randomUUID()){
+ const {access_token,refresh_token,expires_at,expires_in}=v;
+ if(!access_token||!refresh_token)throw Error('로그인 정보를 확인할 수 없습니다.');
+ session={group,access_token,refresh_token,expires_at:expires_at||Date.now()/1000+(expires_in||3600)};
+ try{if(remember)localStorage.setItem(authKey,JSON.stringify(session));else localStorage.removeItem(authKey)}
+ catch{remember=false;note('브라우저 저장소를 사용할 수 없어 현재 화면에서만 로그인됩니다.')}
+}
+function forget(){
+ remember=false;
+ try{localStorage.removeItem(authKey)}catch{}
+ login()
+}
+async function renew(){
+ const before=session;
+ const refresh=async()=>{
+ if(!before||before!==session)throw Error('로그인 상태가 변경되었습니다.');
+ if(remember){
+ const newer=stored();
+ if(!newer){forget();throw Error('다시 로그인하세요.')}
+ if(newer.group!==before.group){login();throw Error('다른 탭에서 계정이 변경되었습니다. 새로고침해 주세요.')}
+ if(newer.refresh_token!==before.refresh_token){session=newer;return}
+ }
+ try{
+ const next=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:before.refresh_token});
+ if(before!==session)throw Error('로그인 상태가 변경되었습니다.');
+ keep(next,before.group)
+ }catch(e){if([400,401,403].includes(e.status)){forget();throw Error('로그인이 만료되었습니다. 다시 로그인해 주세요.')}throw e}
+ };
+ return globalThis.navigator?.locks&&remember?navigator.locks.request(authKey,refresh):refresh()
 }
 async function rpc(fn,data={}){
  if(!session)throw Error('다시 로그인하세요.');
- if(Date.now()/1000>session.expires_at-90)session=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:session.refresh_token});
- return request('/rest/v1/rpc/utja_'+fn,data,true)
+ if(Date.now()/1000>session.expires_at-90)await renew();
+ const send=()=>request('/rest/v1/rpc/utja_'+fn,data,true);
+ try{return await send()}catch(e){if(e.status!==401)throw e;await renew();return send()}
 }
-function login(){historyView=null;db=session=draft=null;filter={};year=yearNow();tab='report';cash=false;$('pop').close();$('top').innerHTML='';$('app').innerHTML=`<article class="login">${brand}<p>멤버 계정으로 로그인해 주세요.</p><form id="signin"><label>이메일<input type="email" autocomplete="username" required id="email"></label><label>비밀번호<input type="password" autocomplete="current-password" required id="pass"></label><button class="primary full">로그인</button></form></article>`}
-async function fetchData(){const d=await rpc('snapshot');if(!d?.cfg||!Array.isArray(d.paid))throw Error('리포트를 불러오지 못했습니다.');if(!d.offset_version)throw Error('Supabase에서 v1.5 추가 SQL을 실행한 뒤 로그인하세요.');db=d;if(!admin())tab='report'}
-async function save(cmd,p,text){let rev=await rpc('apply',{cmd,p,expected:db.cfg.revision});$('pop').close();draft=null;
+function login(){remember=false;historyView=null;db=session=draft=null;filter={};year=yearNow();tab='report';cash=false;$('pop').close();$('top').innerHTML='';$('app').innerHTML=`<article class="login">${brand}<p>멤버 계정으로 로그인해 주세요.</p><form id="signin"><label>이메일<input type="email" autocomplete="username" required id="email"></label><label>비밀번호<input type="password" autocomplete="current-password" required id="pass"></label><label class="check-option"><input type="checkbox" id="remember" checked>로그인 유지 (개인 기기 전용)</label><button class="primary full">로그인</button></form></article>`}
+async function fetchData(){const d=await rpc('snapshot');if(!session)throw Error('다시 로그인하세요.');if(!d?.cfg||!Array.isArray(d.paid))throw Error('리포트를 불러오지 못했습니다.');if(!d.offset_version||!Array.isArray(d.cfg.regular_types))throw Error('Supabase에서 v1.6 추가 SQL을 실행한 뒤 로그인하세요.');db=d;if(!admin())tab='report'}
+async function save(cmd,p,text){let rev=await rpc(cmd==='regular_types'?'regular_save':'apply',{cmd,p,expected:db.cfg.revision});$('pop').close();draft=null;
  try{await fetchData();if(db.cfg.revision<rev)throw Error();render();note(text||'저장 후 다시 조회했습니다.',true)}catch{note('서버 저장은 완료됐지만 다시 조회하지 못했습니다. 새로고침을 눌러주세요.')}}
 function render(){
- $('top').innerHTML='<header>'+brand+(admin()?'<nav>'+[['report','리포트'],['import','입출금 관리'],['settings','설정']].map(([k,s])=>btn(k,s,(tab===k||k==='import'&&tab==='ledger')?'on':'')).join('')+'</nav>':'')+'<small class="end">'+esc(nameOf(db.me)||'')+' · '+(admin()?'관리자':'멤버')+'</small>'+btn('refresh','새로고침','plain')+btn('logout','로그아웃','plain')+'</header>';
+ $('top').innerHTML='<header>'+brand+(admin()?'<nav>'+[['report','연도별 회비'],['import','입출금 기록 등록'],['ledger','입출금 내역 조회'],['settings','설정']].map(([k,s])=>btn(k,s,tab===k?'on':'')).join('')+'</nav>':'')+'<small class="end">'+esc(nameOf(db.me)||'')+' · '+(admin()?'관리자':'멤버')+'</small>'+btn('refresh','새로고침','plain')+btn('logout','로그아웃','plain')+'</header>';
  $('app').innerHTML=tab==='report'?report():tab==='settings'?settings():management();
  if(tab==='ledger')ledger()
 }
@@ -165,13 +211,13 @@ function cell(u,i,s){if(cash)return u.actual[i]?String(u.actual[i]/10000):'–';
 function report(){
  let s=stats(db,year),me=s.people.find(o=>o.id===db.me),last=db.mine.find(o=>o.day.startsWith(String(year))),cur=year===yearNow(),debts=s.people.filter(o=>o.diff>0);
  let line=(l,v,end=false)=>'<div class="line '+(end?'total':'')+'">'+esc(l)+'<b>'+won(v)+'</b></div>';
- return `<div class="row"><div class="bar">${btn('prev','‹','plain year')}<select aria-label="조회 연도" id="year" class="year">${range(yearNow()-2018).reverse().map(i=>op(i+2019,(i+2019)+'년',year)).join('')}</select>${btn('next','›','plain year')}</div><div class="bar"><small>최근 입출금일　${s.latest?day(s.latest):'내역 없음'}</small>${admin()?btn('png','↓　이미지 저장'):''}</div></div>
+ return `<div class="row"><div class="bar">${btn('prev','‹','plain year')}<select aria-label="조회 연도" id="year" class="year">${range(yearNow()-2018).reverse().map(i=>op(i+2019,(i+2019)+'년',year)).join('')}</select>${btn('next','›','plain year')}</div><div class="bar"><small>최근 입출금일　${s.latest?day(s.latest):'내역 없음'}</small>${admin()?btn('png','요약버전캡쳐'):''}</div></div>
  ${!s.latest||s.partial||s.balance==null||!s.people.length?'<div class="warn">'+(!s.people.length?'설정에서 멤버 6명을 먼저 등록하세요. ':!s.latest?'거래 등록 전입니다. 아래 금액은 아직 납부 내역을 반영하지 않았습니다. ':s.partial?'미확인 입금이 있어 미납금은 잠정 값입니다. ':'최종 거래 시각이 같아 잔액 확인이 필요합니다.')+'</div>':''}
  <section><div>${cur?'현재':'연말'} 잔액<h1>${won(s.balance)}</h1><small>전년도 이월 잔액　${won(s.carry)}</small></div><div>${cur?'전체 미납금':year+'년까지 남은 미납금'}<h1>${won(s.due)}</h1><small>미납 ${debts.length}명　·　${debts.some(u=>u.diff%s.fee)?'부분 납부 포함':'총 '+s.due/s.fee+'회'}</small></div><div>${cur?'모두 납부하면':'연말 기준 완납 예상액'}<h1>${won(s.expected)}</h1><small>${cur?'잔액 + '+s.through+'까지의 미납금':'연말 잔액 + 당시 미납금 '+won(s.closingDue)}</small></div></section>
  <article><div class="row"><h2>멤버별 회비 현황</h2><div class="switch">${btn('check','납부 체크',cash?'':'on')+btn('cash','실제 입금액',cash?'on':'')}</div></div>
- ${me?`<aside><b>${esc(me.name)} 님의 회비</b><span>연 입금　${won(me.total)}</span><span>${paymentStatus(me.diff,s.fee)} ${me.diff&&me.diff%s.fee===0?'· '+won(Math.abs(me.diff)):''}</span><span>${last?.is_offset?'최근 상계':'최근 입금'}　${last?day(last.day).slice(5)+'   '+won(last.amount):'없음'}</span>${btn('mine','내 납부 이력  ›','end plain')}</aside>`:''}
+ ${me?`<aside><b>${esc(me.name)} 님의 회비</b><span>연 입금　${won(me.total)}</span><span>${paymentStatus(me.diff,s.fee)} ${me.diff&&me.diff%s.fee===0?'· '+won(Math.abs(me.diff)):''}</span><span>${last?.is_offset?'최근 상계':'최근 입금'}　${last?last.day.slice(0,10)+' · '+won(last.amount):'없음'}</span>${btn('mine','내 납부 이력  ›','end plain')}</aside>`:''}
  ${table(['멤버','누적 상태','미납금','연 입금액',...range(12).map(i=>(i+1)+'월')],s.people.map(u=>`<tr><td title="${esc(u.name)}${admin()?' 납부 이력':''}">${admin()?btn('memberHistory',u.name,'history-name',u.id):'<b>'+esc(u.name)+'</b>'}</td><td class="${u.diff>0?'due':u.diff<0?'blue':''}">${paymentStatus(u.diff,s.fee)}</td><td class="num ${u.diff>0?'due':''}">${fmt(Math.max(0,u.diff))}</td><td class="num">${fmt(u.total)}</td>${range(12).map(i=>{let v=cell(u,i,s);return '<td class="'+(i>=s.last&&!u.fill[i]&&!cash?'future':'')+'">'+(cash||v==='·'?v:'<span title="'+won(u.fill[i])+(admin()&&u.lateMark[i]?' · 이후 연도 입금':'')+'" class="'+(v==='✓'?'tick'+(admin()&&u.lateMark[i]?' late-dot':''):v?'part':'blank')+'">'+(v==='일부'?'◐':v)+'</span>')+'</td>'}).join('')}</tr>`).join(''),'grid')}
- <footer>${cash?'단위 만원 · 입금일 기준 · 상계는 지급일에 포함합니다.':'✓ 납부 완료　□ 미납　◐ 일부 납부　· 아직 도래하지 않은 달'}<span>${cur?'2019년 1월부터 '+s.through+'까지 미납 계산':'체크·미납은 이후 입금까지 반영 · 연 입금액은 입금일 기준 (상계 포함)'}</span></footer></article>
+ <footer>${cash?'단위 만원 · 입금일 기준 · 상계는 지급일에 포함합니다.':'✓ 납부 완료　□ 미납　◐ 일부 납부　· 아직 도래하지 않은 달'}<span>${cur?'2019년 1월 ~ '+s.through+' 납부 이력':'체크·미납은 이후 입금까지 반영 · 연 입금액은 입금일 기준 (상계 포함)'}</span></footer></article>
  <div class="split"><article><h2>${cur?'올해':year+'년'} 모인 회비</h2>${s.income.map(([l,v])=>line(l,v)).join('')+line('수입 합계',sum(s.income,v=>v[1]),true)}</article><article><h2>어디에 썼을까요?</h2>${s.expenses.map(expenseLine).join('')+line('지출 합계',sum(s.expenses,e=>e.amount),true)}</article></div>
  ${s.adjust||s.gap?'<article><h2>오입금·오출금 정산　<small>수입·지출 합계 제외</small></h2>'+line('연간 오입금',s.adjust?.received||0)+line('오입금 반환',s.adjust?.returned||0)+line('연간 오출금',s.adjust?.wrong_out||0)+line('오출금 반환',s.adjust?.recovered||0)+line('누적 정산 차액 (입금 − 출금)',s.gap,true)+'</article>':''}`
 }
@@ -241,12 +287,28 @@ function typeList(){return [...new Set(['지출 기타','회식',...(db.cfg.expe
 function typeSelect(i,x=''){return '<select required aria-label="지출 유형" data-exp="'+i+'" id="cat'+i+'">'+op('','지출 유형 선택',x)+typeList().map(t=>op(t,t,x)).join('')+'<option value="">＋ 유형 추가…</option></select>'}
 function checkType(n){n=norm(n);if(!n||n.length>30||n==='오입금'||special(n)||n==='오출금 반환')throw Error('다른 유형명을 1~30자로 입력하세요.');return n}
 function setClass(o,v,manual){o.recovered=v==="recover";if(o.recovered){v="other_income";manual=true}o.category=v==='mistake'?'오입금':'';if(v==='mistake'){v='other_income';manual=true}o.member_id=db.members.some(m=>m.id===v)?v:null;o.classification=o.member_id?'dues':v||'unmatched';o.match_source=manual?'manual':'automatic'}
-function management(){return `<div class="bar switch" style="width:max-content">${btn('import','데이터 등록',tab==='import'?'on':'')+btn('ledger','입출금 내역',tab==='ledger'?'on':'')}</div>`+(tab==='import'?`<article><h2>은행 거래내역 붙여넣기</h2><p>2019년 1월부터 누적 내역을 복사하세요. 기존 내역과 겹쳐도 됩니다.</p><small>거래일시　구분　거래금액　거래 후 잔액　거래구분　내용　메모</small><textarea id="raw" aria-label="은행 거래내역" placeholder="엑셀에서 복사한 7개 열을 여기에 붙여넣으세요."></textarea><div class="bar">${btn('preview','분석 및 미리보기','primary')+btn('clear','입력 비우기')}</div></article><div id="preview"></div>`:`<article><div class="bar"><input type="date" aria-label="시작일" id="from" value="${filter.from||''}"> ~ <input type="date" aria-label="종료일" id="until" value="${filter.until||''}"><select aria-label="입출금 구분" id="direction">${[['','입출금 전체'],['deposit','입금'],['withdrawal','출금']].map(([v,l])=>op(v,l,filter.direction)).join('')}</select><select aria-label="거래 유형" id="type">${ledgerOptions(filter.direction,filter.type)}</select><select aria-label="멤버" id="person">${op('','모든 멤버','')+members(filter.person)}</select>${btn('reset','조건 초기화')}</div><div id="list"></div></article>`)}
+function management(){return (tab==='import'?`<article><h2>은행 거래내역 붙여넣기</h2><p>2019년 1월부터 누적 내역을 복사하세요. 기존 내역과 겹쳐도 됩니다.</p><small>거래일시　구분　거래금액　거래 후 잔액　거래구분　내용　메모</small><textarea id="raw" aria-label="은행 거래내역" placeholder="엑셀에서 복사한 7개 열을 여기에 붙여넣으세요."></textarea><div class="bar">${btn('preview','분석 및 미리보기','primary')+btn('clear','입력 비우기')}</div></article><div id="preview"></div>`:`<article><div class="bar"><input type="date" aria-label="시작일" id="from" value="${filter.from||''}"> ~ <input type="date" aria-label="종료일" id="until" value="${filter.until||''}"><select aria-label="입출금 구분" id="direction">${[['','입출금 전체'],['deposit','입금'],['withdrawal','출금']].map(([v,l])=>op(v,l,filter.direction)).join('')}</select><select aria-label="거래 유형" id="type">${ledgerOptions(filter.direction,filter.type)}</select><select aria-label="멤버" id="person">${op('','모든 멤버','')+members(filter.person)}</select><label class="check-option"><input type="checkbox" id="exceptions" ${filter.exceptions?'checked':''}>예외처리만</label>${btn('reset','조건 초기화')}</div><div id="list"></div></article>`)}
+function exceptionRow(t,f,selected){
+ const parts=(t.parts||[t]).filter(p=>!selected.has(regularKey(t,p))&&ledgerHit(t.parts?{...t,parts:[p]}:t,f.direction,f.type,f.person));
+ if(!parts.length)return [];
+ return t.parts?[{...t,parts,amount:sum(parts,p=>p.amount)}]:[t]
+}
+function publicCell(t){
+ if(t.parts)return t.parts.map(p=>esc((nameOf(p.member_id)||txType(p))+' '+won(Math.abs(p.amount)))).join('<br>');
+ if(t.offset_fee)return [t.report_label,nameOf(t.offset_member)+' 회비 상계 '+won(t.offset_fee),'총지출 '+won(Math.abs(t.amount)+t.offset_fee)].filter(Boolean).map(esc).join('<br>');
+ return esc(nameOf(t.member_id)||t.report_label)
+}
 function ledger(){
- filter=Object.fromEntries(['from','until','direction','type','person'].map(k=>[k,$(k).value]));let {from,until,type,person}=filter;
+ filter=Object.fromEntries(['from','until','direction','type','person'].map(k=>[k,$(k).value]));filter.exceptions=!!$("exceptions")?.checked;let {from,until,type,person}=filter;
  if(from&&until&&from>until){$('list').textContent='시작일과 종료일을 확인하세요.';return}
  let a=db.tx.filter(t=>(!from||t.traded_at>=from)&&(!until||t.traded_at.slice(0,10)<=until)&&ledgerHit(t,filter.direction,type,person));
- let bad=gaps(db.tx);$('list').innerHTML=(bad.length?'<div class="warn">전체 거래 잔액 불일치 '+bad.length+'건\n'+esc(bad.slice(0,5).join('\n'))+'</div>':'')+'<p>'+a.length+'건</p>'+table(['거래일시','구분','금액','잔액','거래구분','내용','메모','멤버 / 공개명','관리'],a.map(t=>`<tr><td>${t.traded_at.replace('T',' ')}</td><td>${esc(txType(t))}</td><td class="num">${fmt(t.amount)}</td><td class="num">${fmt(t.balance_after)}</td><td>${esc(t.bank_category)}</td><td class="wrap">${esc(t.bank_content)}</td><td class="wrap">${esc(t.bank_memo)}</td><td>${esc(t.parts?describe(t):t.offset_fee?[t.report_label,offsetNote(t)].filter(Boolean).join(' · '):nameOf(t.member_id)||t.report_label)}</td><td>${btn('edit','수정','',t.id)+btn('delete','삭제','plain due',t.id)}</td></tr>`).join(''))
+ if(filter.exceptions){
+ const selected=new Set(db.cfg.regular_types||regularDefaults);
+ a=a.flatMap(t=>exceptionRow(t,filter,selected))
+ }
+ let bad=gaps(db.tx);$('list').innerHTML=(bad.length?'<div class="warn">전체 거래 잔액 불일치 '+bad.length+'건\n'+esc(bad.slice(0,5).join('\n'))+'</div>':'')+'<p>'+a.length+'건'+(filter.exceptions?' · 분할 거래는 예외 항목 금액만 표시합니다. 잔액과 수정은 원거래 기준입니다.':'')+'</p>'+table(['거래일시','구분',filter.exceptions?'예외 금액':'금액','잔액','거래구분','내용','메모','멤버 / 공개명','관리'],a.map(t=>`<tr><td>${t.traded_at.replace('T',' ')}</td><td>${esc(txType(t))}</td><td class="num">${fmt(t.amount)}</td><td class="num">${fmt(t.balance_after)}</td><td>${esc(t.bank_category)}</td><td class="wrap">${esc(t.bank_content)}</td><td class="wrap">${esc(t.bank_memo)}</td><td>${publicCell(t)}</td><td>${btn('edit',filter.exceptions&&t.parts?'원본 수정':'수정','',t.id)+(filter.exceptions&&t.parts?'':btn('delete','삭제','plain due',t.id))}</td></tr>`).join(''))
+ const labels=['거래일시','구분',filter.exceptions?'예외 금액':'금액','잔액','거래구분','내용','메모','멤버 / 공개명','관리'];
+ $('list').querySelectorAll?.('td').forEach(td=>td.dataset.label=labels[td.cellIndex])
 }
 function refreshReview(){
  if(!draft)return;
@@ -339,12 +401,26 @@ async function saveAuto(){
  await save('auto_rule_save',{...r,ids,include_manual},'자동 분류 규칙 저장 완료 · 기존 '+ids.length+'건 변경');autoEditId=''
 }
 
+const regularDefaults=['in:dues','in:interest','out:회식','out:입학축하금'];
+const outKey=c=>'out:'+(norm(c).replaceAll(' ','')==='입학축하금'?'입학축하금':norm(c));
+function regularKey(t,p){
+ if(t.direction==='withdrawal')return outKey(p.category||'지출 기타');
+ return 'in:'+(p.classification==='dues'?'dues':p.category==='오출금 반환'?'recover':ruleDest(p))
+}
+function regularPanel(){
+ const selected=db.cfg.regular_types||regularDefaults;
+ const income=[['in:dues','회비'],['in:interest','이자'],['in:other_income','기타 수입'],['in:mistake','오입금'],['in:recover','오출금 반환']];
+ const expense=new Map(['입학축하금',...typeList(),...db.tx.flatMap(t=>t.direction==='withdrawal'&&t.parts?t.parts.map(p=>p.category).filter(Boolean):[])].map(c=>[outKey(c),c]));
+ for(const k of selected)if(k.startsWith('out:')&&!expense.has(k))expense.set(k,k.slice(4));
+ const group=(label,items)=>'<div class="bar"><strong>'+label+'</strong>'+items.map(([k,n])=>'<label class="check-option"><input type="checkbox" name="regular" value="'+esc(k)+'" '+(selected.includes(k)?'checked':'')+'>'+esc(n)+'</label>').join('')+'</div>';
+ return '<article><h2>정규처리</h2><p>체크하지 않은 유형은 예외처리로 조회됩니다. 분할 거래는 항목별로, 회비를 상계한 지출은 원래 지출 유형으로 구분합니다.</p>'+group('입금',income)+group('출금',[...expense])+'<p>'+btn('regularSave','정규처리 저장','primary')+'</p></article>'
+}
 function settings(){
  autoEditId='';
  let ms=db.members;return `<article><h2>멤버 설정</h2><p>2019년 1월 시작　·　월회비 30,000원　·　최초 잔액 0원</p><div class="six">${range(Math.max(ms.length,6)).map(i=>'<input aria-label="멤버 '+(i+1)+'" maxlength="20" placeholder="멤버 '+(i+1)+' 이름" id="m'+i+'" value="'+esc(ms[i]?.name)+'">').join('')}</div><p>${btn('names','멤버 저장','primary')}</p><small>기존 이름 변경은 같은 멤버의 이름 정정에만 사용하세요. 기존 거래의 멤버 연결은 유지됩니다.</small></article>
  <article><h2>로그인 계정 연결</h2><p>Supabase Authentication에서 만든 계정을 확인한 뒤 본인 이름에 연결하세요. 관리자도 연결하면 개인 요약이 표시됩니다.</p>
  ${table(['이메일','권한','멤버','연결'],db.accounts.map(u=>`<tr><td>${esc(u.email)}</td><td>${u.role==='admin'?'관리자':u.role?'멤버':'미연결'}</td><td><select aria-label="계정 연결" id="u${u.id}">${op('','연결 없음',u.member)+members(u.member)}</select></td><td>${u.confirmed?btn('link','적용','',u.id):'이메일 미인증'}</td></tr>`).join(''))}</article>
- <article><h2>지출 유형</h2><div class="types">${typeList().map(c=>'<span>'+esc(c)+'</span>').join('')}</div><div class="bar"><input id="newType" maxlength="30" aria-label="새 지출 유형" placeholder="새 지출 유형">${btn('newType','유형 추가','primary')}</div><p><small>거래 등록 중 추가한 유형도 거래 저장 후 다시 사용할 수 있습니다.</small></p></article>
+ ${regularPanel()}<article><h2>지출 유형</h2><div class="types">${typeList().map(c=>'<span>'+esc(c)+'</span>').join('')}</div><div class="bar"><input id="newType" maxlength="30" aria-label="새 지출 유형" placeholder="새 지출 유형">${btn('newType','유형 추가','primary')}</div><p><small>거래 등록 중 추가한 유형도 거래 저장 후 다시 사용할 수 있습니다.</small></p></article>
  ${autoSettings()}<article><h2>입금자 매핑</h2><p>멤버 이름과 이름 앞뒤의 월 표기를 자동 인식합니다. 예: 홍길동1-7월, 홍길동9월, 5월홍길동, 홍길동5-12, 홍길동(10월). 정확한 명칭이 우선이며, 후보가 여러 명이면 직접 확인합니다. 월 표기는 입금자 식별에만 사용합니다.</p>
  <div class="bar"><input id="alias" aria-label="입금자명" placeholder="예) 홍길도" maxlength="80"><select id="match" aria-label="매핑 방식"><option value="exact">완전 일치</option><option value="month_suffix">이름 + 납부월 자동 인식</option></select><select aria-label="실제 멤버" id="who">${members('')}</select><select id="scope" aria-label="반영 범위"><option value="future">앞으로 등록분</option><option value="all">과거 포함 전체</option></select>${btn('rule','규칙 저장','primary')}</div>
  ${table(['입금자명','실제 멤버','관리'],db.maps.map(o=>'<tr><td>'+esc(o.alias)+(o.match_type==='exact'?'':' (월 표기)')+'</td><td>'+esc(nameOf(o.member_id))+'</td><td>'+btn('loadmap','수정','',o.id)+btn('remove','삭제','plain due',o.id)+'</td></tr>').join(''))}</article>`
@@ -422,21 +498,21 @@ function picture(s,offset=0){
  let x=c.getContext('2d');x.scale(2,2);
  const navy='#223f70',ink='#182b47',r='#b3342c',p='#eaf1fc',w='#fff';
  function box(l,y,width,height,b){x.fillStyle=b;x.fillRect(l,y,width,height)}
- function text(v,l,y,size=24,b=ink,align='left',max=1000){x.textAlign=align;x.fillStyle=b;x.font='900 '+size+'px NanumSquareNeo,"Malgun Gothic",Arial,"Noto Sans CJK KR",sans-serif';x.fillText(String(v),l,y,max)}
- box(0,0,1080,h,w);box(0,0,1080,214,navy);text(year+'년 웃자 회비',44,65,38,w);text('최근 입출금일  '+(s.latest?day(s.latest):'내역 없음'),1030,63,22,w,'right');
+ function text(v,l,y,size=24,b=ink,align='left',max=1000){x.textAlign=align;x.fillStyle=b;x.font='700 '+size+'px Pretendard,"Malgun Gothic",Arial,"Noto Sans CJK KR",sans-serif';x.fillText(String(v),l,y,max)}
+ box(0,0,1080,h,w);box(0,0,1080,214,navy);text(year+'년 웃자 회비',44,65,38,w);
  (s.past?['연말 잔액','해당 연도까지 남은 미납금','연말 기준 완납 예상액']:['잔액','전체 미납금','모두 납부하면']).forEach((t,i)=>{text(t,46+i*342,121,22,p);text(won([s.balance,s.due,s.expected][i]),46+i*342,174,34,w,'left',320)});
  text('멤버별 회비 현황',44,281,30);if(cash)text('실제 입금액 (만원)',1034,280,22,navy,'right');
  box(40,310,1000,50,p);text('멤버',54,343,22);text('누적 상태',205,343,22,ink,'center');range(12).forEach(i=>text(i+1,320+i*62,343,22,ink,'center'));
  s.people.forEach((u,j)=>{let y=398+j*58;text(u.name,50,y,23,ink,'left',100);text(paymentStatus(u.diff,s.fee),211,y,22,u.diff>0?r:navy,'center',135);
  range(12).forEach(i=>{let l=320+i*62,v=cell(u,i,s);if(cash||v==='·'||v==='일부')text(v,l,y,22,navy,'center',55);else if(!v){x.strokeStyle='#db9e96';x.lineWidth=2;x.strokeRect(l-13,y-21,26,26)}else{box(l-15,y-23,30,30,navy);x.strokeStyle=w;x.lineWidth=3;x.beginPath();x.moveTo(l-9,y-9);x.lineTo(l-2,y-2);x.lineTo(l+9,y-16);x.stroke()}});box(40,y+18,1000,1,p)});
- text(s.past?'체크·미납은 이후 입금까지 반영 · 예상액은 연말 잔액 + 당시 미납금 '+won(s.closingDue):'2019년 1월부터 '+s.through+'까지 미납 계산',45,766,22);
+ text(s.past?'체크·미납은 이후 입금까지 반영 · 예상액은 연말 잔액 + 당시 미납금 '+won(s.closingDue):'2019년 1월 ~ '+s.through+' 납부 이력',45,766,22);
  text('전년도 이월 '+won(s.carry)+'     연간 수입 '+won(sum(s.income,z=>z[1])),45,818,24);
  if(s.adjust||s.gap)text('오입금 '+won(s.adjust?.received||0)+'   반환 '+won(s.adjust?.returned||0)+'   오출금 '+won(s.adjust?.wrong_out||0)+'   반환 '+won(s.adjust?.recovered||0)+'   누적 차액 '+won(s.gap),45,850,20,navy,'left',985);text('어디에 썼을까요?',45,893,30);text('총 '+won(sum(s.expenses,z=>z.amount)),1030,893,27,navy,'right');
  let pos=952;list.forEach(e=>{text(e.day,45,pos,21,ink,'left',160);text(expenseName(e),225,pos,23,ink,'left',555);text(won(e.amount),1030,pos,24,ink,'right',220);if(e.offset_fee){pos+=34;text(offsetText(e),1030,pos,19,navy,'right',800)}pos+=52});
  text('웃자 회비     '+(1+offset/36)+' / '+Math.max(1,Math.ceil(s.expenses.length/36)),1030,h-28,20,navy,'right');return c
 }
 async function png(){
- if(document.fonts)await document.fonts.load('900 24px NanumSquareNeo','웃자 회비').catch(()=>{});
+ if(document.fonts)await document.fonts.load('700 24px Pretendard','웃자 회비').catch(()=>{});
  let s=stats(db,year);if(!s.latest||s.partial||s.balance==null||s.people.length!==6||gaps(db.tx).length)throw Error('입출금과 멤버 6명, 미확인 입금 및 잔액을 확인 후 저장하세요.');
  modal('공유 이미지 미리보기','<p>멤버 이름과 납부 상태가 포함됩니다. 모임 안에서만 공유하세요.</p><div class="stack" id="images"></div>');
  for(let i=0;i<Math.max(s.expenses.length,1);i+=36){let c=picture(s,i),a=document.createElement('a');a.download='웃자회비_'+year+'_'+(cash?'입금액':'납부체크')+'_'+(1+i/36)+'.png';a.href=c.toDataURL('image/png');a.textContent='PNG 저장 '+(1+i/36);c.className='full';$('images').append(c,a)}
@@ -451,7 +527,7 @@ function changeHistoryYear(next,focusId){
 }
 function showHistory(memberId,own,selected=year,changing=false){
  if(own?memberId!==db.me:!admin())return;
- const u=stats(db,selected).people.find(o=>o.id===memberId);
+ const annual=stats(db,selected),u=annual.people.find(o=>o.id===memberId);
  if(!u)throw Error('멤버 연결을 확인하세요.');
  if(!Array.isArray(own?db.mine:db.tx))throw Error('납부 이력을 불러오지 못했습니다. 새로고침해 주세요.');
  const entries=own?db.mine:db.tx.flatMap(t=>t.offset_fee&&t.offset_member===memberId?[{day:t.traded_at.slice(0,10),amount:t.offset_fee,is_offset:true}]:(t.parts||[t])
@@ -460,19 +536,26 @@ function showHistory(memberId,own,selected=year,changing=false){
  const first=Number((db.cfg.first_due_month||'2019-01-01').slice(0,4));
  const last=Math.max(yearNow(),first+Math.floor((Math.ceil(sum(entries,e=>e.amount)/db.cfg.monthly_fee)-1)/12));
  const lines=allocatedHistory(entries,selected,db.cfg);
+ const display=lines.slice();
+ if(selected<=yearNow())for(let i=0;i<annual.last;i++){
+ const ym=selected+'-'+pad(i+1);
+ const missing=annual.fee-sum(lines.filter(t=>t.ym===ym),t=>t.amount);
+ if(missing>0)display.push({ym,missing})
+ }
+ display.sort((a,b)=>a.ym.localeCompare(b.ym));
  historyView={memberId,own,first,last,selected};
  const years=`<div class="bar history-years" role="group" aria-label="납부 이력 연도">
  <button type="button" class="plain year" id="historyPrev" data-act="historyPrev" aria-label="이전 연도" ${selected<=first?'disabled':''}>‹</button>
  <select class="year" id="historyYear" aria-label="납부 대상 연도">${range(last-first+1).map(i=>op(last-i,(last-i)+'년',selected)).join('')}</select>
  <button type="button" class="plain year" id="historyNext" data-act="historyNext" aria-label="다음 연도" ${selected>=last?'disabled':''}>›</button></div>`;
- const body=`<p>${selected}년 대상 회비 납부액 ${won(sum(lines,e=>e.amount))} · ${selected>yearNow()?'선납':paymentStatus(u.diff,db.cfg.monthly_fee)}</p><small>누적 납부액 ${won(u.atClose)} (조회 연도까지, 상계 포함)</small>`+years+table(['대상월','실제 입금일','금액'],lines.map(t=>'<tr><td>'+t.ym+'</td><td>'+esc(t.day)+(t.is_offset?' <small>상계</small>':'')+'</td><td>'+won(t.amount)+'</td></tr>').join(''));
+ const body=`<p>${selected}년 대상 회비 납부액 ${won(sum(lines,e=>e.amount))} · ${selected>yearNow()?'선납':paymentStatus(u.diff,db.cfg.monthly_fee)}</p><small>누적 납부액 ${won(u.atClose)} (조회 연도까지)</small>`+years+table(['대상월','실제 입금일','금액'],display.map(t=>t.missing?'<tr class="due"><td>'+t.ym+'</td><td>미납</td><td>'+won(t.missing)+'</td></tr>':'<tr><td>'+t.ym+'</td><td>'+esc(t.day)+(t.is_offset?' <small>상계</small>':'')+'</td><td>'+won(t.amount)+'</td></tr>').join(''));
  if(changing&&$('historyBody'))$('historyBody').innerHTML=body;
  else modal(own?'내 납부 이력':u.name+' 님의 납부 이력','<div id="historyBody">'+body+'</div>');
 
 }
 async function action(a,id){
  if(a==='close')return $('pop').close();
- if(a==='logout'){try{await request('/auth/v1/logout?scope=local',{},true)}catch{note('서버 로그아웃을 확인하지 못했습니다. 이 화면의 로그인 정보는 지웠습니다.')}login();return}
+ if(a==='logout'){const revoke=request('/auth/v1/logout?scope=local',{},true);forget();try{await revoke}catch{note('서버 로그아웃을 확인하지 못했습니다. 이 화면의 로그인 정보는 지웠습니다.')}return}
  if(!db)return;
  if(['refresh','report','ledger','import','settings'].includes(a)){
  if($('raw')?.value&&!confirm('입력 중인 내용을 비울까요?'))return;
@@ -492,6 +575,7 @@ async function action(a,id){
  if(a==='autoReset')return resetAuto();
  if(a==='autoLoad'){let r=db.auto_rules.find(x=>x.id===id);if(!r)return;autoEditId=id;$('autoDir').value=r.direction;$('autoPattern').value=r.pattern;$('autoMatch').value=r.match_type;autoDestOptions(r.dest);$('autoScope').value='future';$('autoManual').checked=false;$('autoPattern').focus();return}
  if(a==='autoDelete'&&confirm('앞으로의 자동 분류 규칙만 삭제합니다. 기존 거래는 유지됩니다.'))return save('auto_rule_delete',{id},'규칙 삭제 완료');
+ if(a==='regularSave')return save('regular_types',Array.from(document.querySelectorAll('input[name="regular"]:checked'),el=>el.value),'정규처리 기준을 저장했습니다.')
  if(a==='newType'){let n=checkType($('newType').value);if(typeList().includes(n))throw Error('이미 등록된 유형입니다.');return save('expense_type',{name:n},'지출 유형 추가 완료')}
  if(a==='names'){
  let p=range(Math.max(6,db.members.length)).map(i=>({id:db.members[i]?.id||null,name:norm($('m'+i).value)}));
@@ -531,7 +615,7 @@ async function action(a,id){
  if(a==='delete'){let n=gaps(db.tx.filter(o=>o.id!==id)).length;if(confirm(day(t.traded_at)+' '+t.bank_content+' '+won(t.amount)+' 삭제\n삭제 후 잔액 불일치 '+n+'건입니다. 원본 거래가 삭제되며 재등록 시 다시 추가됩니다. 계속할까요?'))await save('delete',{id})}
 }
 document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='signin')run(async()=>{
- session=await request('/auth/v1/token?grant_type=password',{email:$('email').value.trim(),password:$('pass').value});$('pass').value='';
+ const signed=await request('/auth/v1/token?grant_type=password',{email:$('email').value.trim(),password:$('pass').value});$('pass').value='';remember=$('remember').checked;keep(signed);
  await fetchData();render()
 })});
 document.addEventListener('click',e=>{let b=e.target.closest('button[data-act]');if(b)run(()=>action(b.dataset.act,b.dataset.id))});
@@ -539,7 +623,7 @@ document.addEventListener('input',e=>{if(['offFee','offWho'].includes(e.target.i
 document.addEventListener('change',e=>{
  let k=e.target.id;if(k==='historyYear'){run(()=>changeHistoryYear(+e.target.value,k));return}if(k==='offWho'){if(!e.target.value)$('offFee').value='';offsetSummary();}if(k==='autoDir')autoDestOptions();if(k==='year'){year=+e.target.value;render()}
  if(k==='direction'){$('type').innerHTML=ledgerOptions(e.target.value,'');$('type').value='';if(e.target.value==='withdrawal')$('person').value=''}
- if(['from','until','direction','type','person'].includes(k))ledger();
+ if(['from','until','direction','type','person','exceptions'].includes(k))ledger();
  if(e.target.dataset.exp!==undefined){
  const el=e.target;
  if(el.selectedIndex===el.options.length-1){
@@ -558,10 +642,21 @@ document.addEventListener('change',e=>{
  if(draft&&e.target.closest('#preview')){let pos=k.match(/^(?:v|cat|r)(\d+)$/);if(pos)draft.cursor=Number(pos[1]);refreshReview()}
 });
 login();
+if(typeof window!=='undefined'){
+ window.addEventListener('storage',e=>{
+ if(remember&&(e.key===authKey||e.key===null)){
+ const next=stored();
+ if(!next||next.group!==session?.group){remember=false;login()}
+ else session=next
+ }
+ });
+ const saved=stored();
+ if(saved){remember=true;session=saved;run(async()=>{await fetchData();render()})}
+}
 // Check the real loaded font faces; report failures in DevTools without changing the report.
 if(document.fonts?.load){
- Promise.all([400,900].map(w=>document.fonts.load(w+' 15px NanumSquareNeo','웃자 회비 123')))
- .then(faces=>{if(faces.some(a=>!a.length||a.some(f=>f.status!=='loaded')))console.warn('나눔스퀘어 네오 웹폰트 로딩 확인 필요');})
- .catch(e=>console.warn('나눔스퀘어 네오 웹폰트 로딩 실패',e));
+ Promise.all([400,700].map(w=>document.fonts.load(w+' 15px Pretendard','웃자 회비 123')))
+ .then(faces=>{if(faces.some(a=>!a.length||a.some(f=>f.status!=='loaded')))console.warn('Pretendard 웹폰트 로딩 확인 필요');})
+ .catch(e=>console.warn('Pretendard 웹폰트 로딩 실패',e));
 }
 </script></body></html>
