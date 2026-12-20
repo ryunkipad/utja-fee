@@ -1,4 +1,5 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>웃자 회비</title>
+<!doctype html>
+<!-- 웃자 회비 WEB-v1.1 : 입금자 월 표기 인식 확장 --><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>웃자 회비</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#182b47;font:15px/1.5 Arial,'Malgun Gothic',sans-serif;letter-spacing:-.3px;--a:#223f70;--p:#eaf1fc;--r:#b3342c}main,header{max-width:1340px;margin:auto;padding:0 3.7%}header,.row,nav,.brand,.split,section,footer,.line,.bar{display:flex;align-items:center;gap:12px}header{min-height:66px;gap:3vw}.brand{font-size:22px;font-weight:bold;gap:10px;white-space:nowrap}.face{position:relative;width:35px;height:35px;background:var(--a);border-radius:50%}.face:before{content:'';position:absolute;top:10px;left:11px;width:3px;height:4px;background:white;box-shadow:10px 0 white;border-radius:4px}.face:after{content:'';position:absolute;bottom:8px;left:9px;width:13px;height:6px;border:2px solid white;border-radius:0 0 16px 16px;border-top:none}nav button{border:none;border-radius:0;height:65px;color:#59667a}nav .on{border-bottom:3px solid var(--a);color:var(--a)}main{margin:16px auto 36px}.row{justify-content:space-between;flex-wrap:wrap}.bar{flex-wrap:wrap}.end{margin-left:auto}small,footer{font-size:13px;color:#59667a}strong{font-size:21px}button,input,select,textarea{font:inherit;border-radius:8px;border:1px solid #d4dce8;background:white;color:inherit;max-width:100%;padding:8px 11px}button{cursor:pointer;font-size:14px;font-weight:bold;white-space:nowrap;min-height:36px}button:hover{filter:brightness(.96)}button:disabled{opacity:.45;cursor:default}.plain{border:0;background:transparent;padding:5px}.primary,.switch .on{background:var(--a);color:white;border-color:var(--a)}article,section,.white{background:white}article,section{border-radius:17px;margin:14px 0;overflow:hidden}article{padding:17px 23px}section{gap:0}section>div{padding:16px 26px;flex:1}section>div:first-child{background:var(--a);color:white}section>div:nth-child(3){border-left:1px solid #18202e18}section small{color:inherit;opacity:.87}h1{font-size:clamp(21px,2.35vw,31px);margin:4px 0;letter-spacing:-.8px}h2{font-size:19px;margin:0}aside{display:flex;align-items:center;flex-wrap:wrap;background:var(--p);border-radius:9px;padding:6px 15px;gap:14px 3vw;margin:12px 0;font-size:14px}aside b{color:var(--a)}.switch{display:flex;background:#f1f3f6;padding:3px;border-radius:10px}.switch button{border:none;background:transparent;padding:5px 16px;min-height:30px;font-size:13px}.scroll{overflow:auto;max-height:62vh;margin:12px 0}table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:6px 9px;height:35px;border-bottom:1px solid #e9eef4;background:white}th{background:#f5f6f8;color:#526075;font-size:13px;position:sticky;top:0;z-index:2}td.num{text-align:right}.grid td,.grid th{padding:5px 6px}.grid td:nth-child(4){border-right:1px solid #dbe1ee}.grid td:nth-child(n+5){min-width:44px}.grid :is(th,td):first-child{position:sticky;left:0;min-width:82px;max-width:82px;overflow:hidden;text-overflow:ellipsis;z-index:1}.grid :is(th,td):nth-child(2){position:sticky;left:82px;z-index:1}.grid th:nth-child(-n+2){z-index:3}tr.mine td,.soft{background:var(--p)}.tick,.blank,.part{display:inline-grid;place-items:center;width:22px;height:22px;background:var(--a);border-radius:7px;font:bold 16px Arial;color:white}.blank,.part{border:1px solid #e39b91;background:#fff8f6;color:var(--r)}.due{color:var(--r);font-weight:bold}.blue{color:#2461b1}.future{color:#adb7c5;background:#f6f8fc!important}footer{justify-content:space-between;flex-wrap:wrap}.split{gap:16px;align-items:stretch}.split article{flex:1;margin:0}.split article+article{flex:1.5}.line{margin-top:10px;font-size:14px;overflow-wrap:anywhere}.line b{margin-left:auto;white-space:nowrap}.total{border-top:1px solid #dce4ee;padding-top:10px;font-weight:bold;color:var(--a)}dialog,.login{width:min(94%,540px);padding:28px;border:0;border-radius:20px;color:inherit;margin:auto}dialog::backdrop{background:#12223b66}.login{max-width:410px;margin:12vh auto}label{display:grid;gap:6px;margin:16px 0;font-weight:bold}input,select,textarea{font-size:14px;font-weight:400;min-height:38px;min-width:0}textarea{width:100%;min-height:148px;margin:12px 0}#msg:not(:empty),.warn{background:#fff2dc;color:#833b0f;padding:12px;border-radius:9px;margin:10px auto;white-space:pre-line;overflow-wrap:anywhere}#msg:not(:empty){position:sticky;top:4px;z-index:6;max-width:960px;box-shadow:0 2px 15px #15284516}#msg.ok:not(:empty){background:#e0f4ef;color:#11634b}.full{width:100%}.muted{color:#66748b}.stack{display:grid;gap:10px}.six{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wrap{white-space:normal;min-width:110px;overflow-wrap:anywhere}.year{font-size:21px;font-weight:bold;border:0;background:transparent;padding:2px}details{margin:14px 0}summary{cursor:pointer;font-weight:bold}#busy{position:fixed;inset:0;background:#edf2fa88;z-index:20;text-align:center;padding-top:35vh;font-weight:bold;cursor:wait}#busy span{background:white;padding:15px 24px;border-radius:10px}
 @media(max-width:850px){main,header{padding:0 12px}header{flex-wrap:wrap;gap:6px;padding-top:10px;padding-bottom:8px}nav{order:3;width:100%}nav button{height:40px}section{flex-wrap:wrap}section>div{padding:12px}section>div:first-child{flex-basis:100%}section small{font-size:11px}h1{font-size:19px}section>div:first-child h1{font-size:26px}article{padding:14px 12px}.split{display:grid;gap:12px}.bar{gap:6px}.brand{font-size:19px}.six{grid-template-columns:1fr 1fr}aside{gap:6px 16px}header small{font-size:12px}.row{gap:8px}.grid td{min-width:47px}dialog{padding:18px}.year{font-size:18px}footer{font-size:12px}.scroll{margin:10px 0}.login{padding:22px}.line{flex-wrap:wrap}}
@@ -95,12 +96,28 @@ function gaps(rows){
  }i=j}
  return out
 }
+// 월 표기는 멤버 식별에만 사용합니다. 이름은 정확히 일치해야 합니다.
+function validMonthText(value){
+ let t=value.trim();
+ if((t.startsWith('(')&&t.endsWith(')'))||(t.startsWith('（')&&t.endsWith('）')))t=t.slice(1,-1).trim();
+ return /^(?:0?[1-9]|1[012])\s*월$/.test(t)
+ || /^(?:0?[1-9]|1[012])\s*(?:월\s*)?[-~–—～]\s*(?:0?[1-9]|1[012])\s*월?$/.test(t)
+}
+function monthMatch(value,base){
+ const n=norm(value),b=norm(base);
+ return !!b&&n!==b&&((n.startsWith(b)&&validMonthText(n.slice(b.length)))||
+ (n.endsWith(b)&&validMonthText(n.slice(0,-b.length))))
+}
 function matched(v,maps=db.maps){
- const n=norm(v),exact=maps.find(m=>m.match_type==='exact'&&m.alias===n);
+ const n=norm(v),exact=maps.find(m=>m.match_type==='exact'&&norm(m.alias)===n);
  if(exact)return exact.member_id;
- let direct=db.members.find(m=>norm(m.name)===n);if(direct)return direct.id;
- let a=n.match(/^(.+?)\s*(0?[1-9]|1[012])월$/);if(!a)return null;
- return maps.find(m=>m.match_type==='month_suffix'&&m.alias===a[1])?.member_id||db.members.find(m=>norm(m.name)===a[1])?.id||null
+ const direct=db.members.find(m=>norm(m.name)===n);if(direct)return direct.id;
+ // 같은 기본 이름의 수동 패턴은 기본 회원명보다 우선.
+ const bases=new Map(db.members.map(m=>[norm(m.name),m.id]));
+ for(const m of maps)if(m.match_type==='month_suffix')bases.set(norm(m.alias),m.member_id);
+ const ids=new Set([...bases].filter(([b])=>monthMatch(n,b)).map(([,id])=>id));
+ // 여러 멤버가 동시에 후보가 되는 표현은 관리자가 확인.
+ return ids.size===1?[...ids][0]:null
 }
 const kinds={expense:'지출',interest:'이자',other_income:'기타 수입',unmatched:'미확인',dues:'회비'};
 const choose=(x,empty=false)=>(empty?op('','멤버 선택',x):'')+members(x)+op('other_income','기타 수입',x)+op('interest','이자',x);
@@ -140,16 +157,21 @@ function settings(){
  let ms=db.members;return `<article><h2>멤버 설정</h2><p>2019년 1월 시작　·　월회비 30,000원　·　최초 잔액 0원</p><div class="six">${range(Math.max(ms.length,6)).map(i=>'<input aria-label="멤버 '+(i+1)+'" maxlength="20" placeholder="멤버 '+(i+1)+' 이름" id="m'+i+'" value="'+esc(ms[i]?.name)+'">').join('')}</div><p>${btn('names','멤버 저장','primary')}</p><small>기존 이름 변경은 같은 멤버의 이름 정정에만 사용하세요. 기존 거래의 멤버 연결은 유지됩니다.</small></article>
  <article><h2>로그인 계정 연결</h2><p>Supabase Authentication에서 만든 계정을 확인한 뒤 본인 이름에 연결하세요. 관리자도 연결하면 개인 요약이 표시됩니다.</p>
  ${table(['이메일','권한','멤버','연결'],db.accounts.map(u=>`<tr><td>${esc(u.email)}</td><td>${u.role==='admin'?'관리자':u.role?'멤버':'미연결'}</td><td><select aria-label="계정 연결" id="u${u.id}">${op('','연결 없음',u.member)+members(u.member)}</select></td><td>${u.confirmed?btn('link','적용','',u.id):'이메일 미인증'}</td></tr>`).join(''))}</article>
- <article><h2>입금자 매핑</h2><p>이름과 ‘이름4월’은 자동 인식합니다. 등록한 정확한 명칭이 우선합니다. 월 표기는 입금자 식별에만 사용합니다.</p>
- <div class="bar"><input id="alias" aria-label="입금자명" placeholder="예) 홍길도" maxlength="80"><select id="match" aria-label="매핑 방식"><option value="exact">완전 일치</option><option value="month_suffix">이름 + 숫자월</option></select><select aria-label="실제 멤버" id="who">${members('')}</select><select id="scope" aria-label="반영 범위"><option value="future">앞으로 등록분</option><option value="all">과거 포함 전체</option></select>${btn('rule','규칙 저장','primary')}</div>
- ${table(['입금자명','실제 멤버','관리'],db.maps.map(o=>'<tr><td>'+esc(o.alias)+(o.match_type==='exact'?'':'*월')+'</td><td>'+esc(nameOf(o.member_id))+'</td><td>'+btn('loadmap','수정','',o.id)+btn('remove','삭제','plain due',o.id)+'</td></tr>').join(''))}</article>`
+ <article><h2>입금자 매핑</h2><p>멤버 이름과 이름 앞뒤의 월 표기를 자동 인식합니다. 예: 홍길동1-7월, 홍길동9월, 5월홍길동, 홍길동5-12, 홍길동(10월). 정확한 명칭이 우선이며, 후보가 여러 명이면 직접 확인합니다. 월 표기는 입금자 식별에만 사용합니다.</p>
+ <div class="bar"><input id="alias" aria-label="입금자명" placeholder="예) 홍길도" maxlength="80"><select id="match" aria-label="매핑 방식"><option value="exact">완전 일치</option><option value="month_suffix">이름 + 납부월 자동 인식</option></select><select aria-label="실제 멤버" id="who">${members('')}</select><select id="scope" aria-label="반영 범위"><option value="future">앞으로 등록분</option><option value="all">과거 포함 전체</option></select>${btn('rule','규칙 저장','primary')}</div>
+ ${table(['입금자명','실제 멤버','관리'],db.maps.map(o=>'<tr><td>'+esc(o.alias)+(o.match_type==='exact'?'':' (월 표기)')+'</td><td>'+esc(nameOf(o.member_id))+'</td><td>'+btn('loadmap','수정','',o.id)+btn('remove','삭제','plain due',o.id)+'</td></tr>').join(''))}</article>`
 }
 function patch(t,v,manual){let o={id:t.id,report_label:t.report_label};setClass(o,v,manual);return o}
 async function rule(alias,kind,v,scope,selected){
  alias=norm(alias);if(!alias||!nameOf(v))throw Error('명칭과 멤버를 선택하세요.');
  let map={alias,match_type:kind,member_id:v},changes=[],impact=new Map();
+ const nextMaps=[...db.maps.filter(m=>!(norm(m.alias)===alias&&m.match_type===kind)),map];
  for(let t of db.tx){
- const hit=kind==='exact'?norm(t.bank_content)===alias:norm(t.bank_content).replace(/\s*(0?[1-9]|1[012])월$/,'')===alias&&norm(t.bank_content)!==alias&&!db.maps.some(m=>m.match_type==='exact'&&m.alias===norm(t.bank_content));
+ const n=norm(t.bank_content);
+ const hit=kind==='exact'?n===alias:monthMatch(n,alias)
+ &&!db.maps.some(m=>m.match_type==='exact'&&norm(m.alias)===n)
+ &&!db.members.some(m=>norm(m.name)===n)
+ &&matched(n,nextMaps)===v;
  if(t.id===selected||(scope==='all'&&hit&&t.match_source!=='manual'&&['dues','unmatched'].includes(t.classification))){
  changes.push(patch(t,v,false));if(t.member_id!==v){for(let [id,d] of [[v,t.amount],[t.member_id,-t.amount]])if(id)impact.set(id,(impact.get(id)||0)+d)}
  }}
