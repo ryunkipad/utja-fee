@@ -1,8 +1,9 @@
 <!doctype html>
-<!-- 웃자 회비 WEB-v1.1 : 입금자 월 표기 인식 확장 --><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>웃자 회비</title>
+<!-- 웃자 회비 WEB-v1.2 | 거래 검토 · 지출 유형 · 오입금 --><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>웃자 회비</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#182b47;font:15px/1.5 Arial,'Malgun Gothic',sans-serif;letter-spacing:-.3px;--a:#223f70;--p:#eaf1fc;--r:#b3342c}main,header{max-width:1340px;margin:auto;padding:0 3.7%}header,.row,nav,.brand,.split,section,footer,.line,.bar{display:flex;align-items:center;gap:12px}header{min-height:66px;gap:3vw}.brand{font-size:22px;font-weight:bold;gap:10px;white-space:nowrap}.face{position:relative;width:35px;height:35px;background:var(--a);border-radius:50%}.face:before{content:'';position:absolute;top:10px;left:11px;width:3px;height:4px;background:white;box-shadow:10px 0 white;border-radius:4px}.face:after{content:'';position:absolute;bottom:8px;left:9px;width:13px;height:6px;border:2px solid white;border-radius:0 0 16px 16px;border-top:none}nav button{border:none;border-radius:0;height:65px;color:#59667a}nav .on{border-bottom:3px solid var(--a);color:var(--a)}main{margin:16px auto 36px}.row{justify-content:space-between;flex-wrap:wrap}.bar{flex-wrap:wrap}.end{margin-left:auto}small,footer{font-size:13px;color:#59667a}strong{font-size:21px}button,input,select,textarea{font:inherit;border-radius:8px;border:1px solid #d4dce8;background:white;color:inherit;max-width:100%;padding:8px 11px}button{cursor:pointer;font-size:14px;font-weight:bold;white-space:nowrap;min-height:36px}button:hover{filter:brightness(.96)}button:disabled{opacity:.45;cursor:default}.plain{border:0;background:transparent;padding:5px}.primary,.switch .on{background:var(--a);color:white;border-color:var(--a)}article,section,.white{background:white}article,section{border-radius:17px;margin:14px 0;overflow:hidden}article{padding:17px 23px}section{gap:0}section>div{padding:16px 26px;flex:1}section>div:first-child{background:var(--a);color:white}section>div:nth-child(3){border-left:1px solid #18202e18}section small{color:inherit;opacity:.87}h1{font-size:clamp(21px,2.35vw,31px);margin:4px 0;letter-spacing:-.8px}h2{font-size:19px;margin:0}aside{display:flex;align-items:center;flex-wrap:wrap;background:var(--p);border-radius:9px;padding:6px 15px;gap:14px 3vw;margin:12px 0;font-size:14px}aside b{color:var(--a)}.switch{display:flex;background:#f1f3f6;padding:3px;border-radius:10px}.switch button{border:none;background:transparent;padding:5px 16px;min-height:30px;font-size:13px}.scroll{overflow:auto;max-height:62vh;margin:12px 0}table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:6px 9px;height:35px;border-bottom:1px solid #e9eef4;background:white}th{background:#f5f6f8;color:#526075;font-size:13px;position:sticky;top:0;z-index:2}td.num{text-align:right}.grid td,.grid th{padding:5px 6px}.grid td:nth-child(4){border-right:1px solid #dbe1ee}.grid td:nth-child(n+5){min-width:44px}.grid :is(th,td):first-child{position:sticky;left:0;min-width:82px;max-width:82px;overflow:hidden;text-overflow:ellipsis;z-index:1}.grid :is(th,td):nth-child(2){position:sticky;left:82px;z-index:1}.grid th:nth-child(-n+2){z-index:3}tr.mine td,.soft{background:var(--p)}.tick,.blank,.part{display:inline-grid;place-items:center;width:22px;height:22px;background:var(--a);border-radius:7px;font:bold 16px Arial;color:white}.blank,.part{border:1px solid #e39b91;background:#fff8f6;color:var(--r)}.due{color:var(--r);font-weight:bold}.blue{color:#2461b1}.future{color:#adb7c5;background:#f6f8fc!important}footer{justify-content:space-between;flex-wrap:wrap}.split{gap:16px;align-items:stretch}.split article{flex:1;margin:0}.split article+article{flex:1.5}.line{margin-top:10px;font-size:14px;overflow-wrap:anywhere}.line b{margin-left:auto;white-space:nowrap}.total{border-top:1px solid #dce4ee;padding-top:10px;font-weight:bold;color:var(--a)}dialog,.login{width:min(94%,540px);padding:28px;border:0;border-radius:20px;color:inherit;margin:auto}dialog::backdrop{background:#12223b66}.login{max-width:410px;margin:12vh auto}label{display:grid;gap:6px;margin:16px 0;font-weight:bold}input,select,textarea{font-size:14px;font-weight:400;min-height:38px;min-width:0}textarea{width:100%;min-height:148px;margin:12px 0}#msg:not(:empty),.warn{background:#fff2dc;color:#833b0f;padding:12px;border-radius:9px;margin:10px auto;white-space:pre-line;overflow-wrap:anywhere}#msg:not(:empty){position:sticky;top:4px;z-index:6;max-width:960px;box-shadow:0 2px 15px #15284516}#msg.ok:not(:empty){background:#e0f4ef;color:#11634b}.full{width:100%}.muted{color:#66748b}.stack{display:grid;gap:10px}.six{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wrap{white-space:normal;min-width:110px;overflow-wrap:anywhere}.year{font-size:21px;font-weight:bold;border:0;background:transparent;padding:2px}details{margin:14px 0}summary{cursor:pointer;font-weight:bold}#busy{position:fixed;inset:0;background:#edf2fa88;z-index:20;text-align:center;padding-top:35vh;font-weight:bold;cursor:wait}#busy span{background:white;padding:15px 24px;border-radius:10px}
 @media(max-width:850px){main,header{padding:0 12px}header{flex-wrap:wrap;gap:6px;padding-top:10px;padding-bottom:8px}nav{order:3;width:100%}nav button{height:40px}section{flex-wrap:wrap}section>div{padding:12px}section>div:first-child{flex-basis:100%}section small{font-size:11px}h1{font-size:19px}section>div:first-child h1{font-size:26px}article{padding:14px 12px}.split{display:grid;gap:12px}.bar{gap:6px}.brand{font-size:19px}.six{grid-template-columns:1fr 1fr}aside{gap:6px 16px}header small{font-size:12px}.row{gap:8px}.grid td{min-width:47px}dialog{padding:18px}.year{font-size:18px}footer{font-size:12px}.scroll{margin:10px 0}.login{padding:22px}.line{flex-wrap:wrap}}
+#preview .review td{background:#fff5e4;border-bottom-color:#f1d5a7}#preview .review td:first-child{border-left:4px solid #d97b14;color:#894306;font-weight:bold}#preview .review select:invalid{border:2px solid #c4781a}#preview .scroll{max-height:52vh}#preview td:first-child{position:sticky;left:0;font-weight:bold}#preview th:first-child{left:0;z-index:3}#preview .done td:first-child{color:#12664f}#preview select{max-width:200px}#preview .review td:nth-child(2),#preview .review td:nth-child(3){font-weight:bold}#preview .review td:first-child{box-shadow:inset 4px 0 #d97b14;border-left:0}#preview .review select:invalid{color:#853e02;font-weight:bold}#preview .review select option{color:#182b47}.types{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.types span{background:var(--p);padding:5px 10px;border-radius:8px}.bar select{max-width:100%}#preview details[open] summary{margin-bottom:10px}.reviewhead{color:#8e460c}.grouphead{margin:20px 0 8px;font-size:16px}
 </style></head>
 <body><div id="top" class="white"></div><main><div id="msg" role="status"></div><div id="app"></div></main><dialog id="pop"></dialog><div hidden id="busy"><span>처리 중…</span></div>
 <script>
@@ -25,7 +26,7 @@ async function rpc(fn,data={}){
  return request('/rest/v1/rpc/utja_'+fn,data,true)
 }
 function login(){db=session=draft=null;filter={};year=yearNow();tab='report';cash=false;$('pop').close();$('top').innerHTML='';$('app').innerHTML=`<article class="login">${brand}<p>멤버 계정으로 로그인해 주세요.</p><form id="signin"><label>이메일<input type="email" autocomplete="username" required id="email"></label><label>비밀번호<input type="password" autocomplete="current-password" required id="pass"></label><button class="primary full">로그인</button></form></article>`}
-async function fetchData(){const d=await rpc('snapshot');if(!d?.cfg||!Array.isArray(d.paid))throw Error('리포트를 불러오지 못했습니다.');db=d;if(!admin())tab='report'}
+async function fetchData(){const d=await rpc('snapshot');if(!d?.cfg||!Array.isArray(d.paid))throw Error('리포트를 불러오지 못했습니다.');if(!Array.isArray(d.cfg.expense_types))throw Error('Supabase에서 v1.2 추가 SQL을 실행한 뒤 로그인하세요.');db=d;if(!admin())tab='report'}
 async function save(cmd,p,text){let rev=await rpc('apply',{cmd,p,expected:db.cfg.revision});$('pop').close();draft=null;
  try{await fetchData();if(db.cfg.revision<rev)throw Error();render();note(text||'저장 후 다시 조회했습니다.',true)}catch{note('서버 저장은 완료됐지만 다시 조회하지 못했습니다. 새로고침을 눌러주세요.')}}
 function render(){
@@ -46,7 +47,8 @@ function stats(d,y,now=today()){
  let q=d.months.filter(z=>+z.month_start.slice(0,4)===y),expenses=d.expenses.filter(e=>+e.day.slice(0,4)===y),due=sum(people,u=>Math.max(u.diff,0)),balance=bal(end(y));
  const income=[['회비',sum(q,z=>z.dues_income)],['예금이자',sum(q,z=>z.interest_income)],['기타 수입',sum(q,z=>z.other_income)]];
  let unknown=sum(q,z=>z.unmatched_income);if(unknown)income.push(['미확인',unknown]);
- return {people,fee,months,last,expenses,income,due,balance,carry:bal(end(y-1)),latest:end(y)?.day,expected:balance===null?null:balance+due,partial:sum(d.months.filter(z=>+z.month_start.slice(0,4)<=y),z=>z.unmatched_income)>0}
+ let adjust=(d.corrections||[]).find(e=>+e.yr===y),gap=sum((d.corrections||[]).filter(e=>+e.yr<=y),e=>e.received-e.returned);
+ return {adjust,gap,people,fee,months,last,expenses,income,due,balance,carry:bal(end(y-1)),latest:end(y)?.day,expected:balance===null?null:balance+due,partial:sum(d.months.filter(z=>+z.month_start.slice(0,4)<=y),z=>z.unmatched_income)>0}
 }
 function paymentStatus(v,f){return !v?'완납':(v>0?'미납 ':'선납 ')+(v%f?won(Math.abs(v)):Math.abs(v)/f+'회')}
 function cell(u,i,s){if(cash)return u.actual[i]?String(u.actual[i]/10000):'–';if(u.fill[i]===s.fee)return '✓';if(u.fill[i])return '일부';return i>=s.last?'·':''}
@@ -60,7 +62,8 @@ function report(){
  ${me?`<aside><b>${esc(me.name)} 님의 회비</b><span>연 납부　${won(me.total)}</span><span>${paymentStatus(me.diff,s.fee)} ${me.diff&&me.diff%s.fee===0?'· '+won(Math.abs(me.diff)):''}</span><span>최근 입금　${last?day(last.day).slice(5)+'   '+won(last.amount):'없음'}</span>${btn('mine','내 납부 이력  ›','end plain')}</aside>`:''}
  ${table(['멤버','누적 상태','미납금(원)','연 납부액(원)',...range(12).map(i=>(i+1)+'월')],s.people.map(u=>`<tr class="${u===me?'mine':''}"><td title="${esc(u.name)}"><b>${esc(u.name)}</b></td><td class="${u.diff>0?'due':u.diff<0?'blue':''}">${paymentStatus(u.diff,s.fee)}</td><td class="num ${u.diff>0?'due':''}">${fmt(Math.max(0,u.diff))}</td><td class="num">${fmt(u.total)}</td>${range(12).map(i=>{let v=cell(u,i,s);return '<td class="'+(i>=s.last?'future':'')+'">'+(cash||v==='·'?v:'<span title="'+won(u.fill[i])+'" class="'+(v==='✓'?'tick':v?'part':'blank')+'">'+(v==='일부'?'◐':v)+'</span>')+'</td>'}).join('')}</tr>`).join(''),'grid')}
  <footer>${cash?'단위 만원 · 실제 입금한 달에 합산합니다.':'오래된 미납 월부터 반영　✓ 납부 완료　□ 미납　◐ 일부 납부　· 아직 도래하지 않은 달'}<span>2019년 1월부터 ${year}년 ${s.last}월까지 누적</span></footer></article>
- <div class="split"><article><h2>${cur?'올해':year+'년'} 모인 회비</h2>${s.income.map(([l,v])=>line(l,v)).join('')+line('수입 합계',sum(s.income,v=>v[1]),true)}</article><article><h2>어디에 썼을까요?</h2>${s.expenses.map(e=>line(day(e.day).slice(5)+'　 '+e.label,e.amount)).join('')+line('지출 합계',sum(s.expenses,e=>e.amount),true)}</article></div>`
+ <div class="split"><article><h2>${cur?'올해':year+'년'} 모인 회비</h2>${s.income.map(([l,v])=>line(l,v)).join('')+line('수입 합계',sum(s.income,v=>v[1]),true)}</article><article><h2>어디에 썼을까요?</h2>${s.expenses.map(e=>line(day(e.day).slice(5)+'　 '+expenseName(e),e.amount)).join('')+line('지출 합계',sum(s.expenses,e=>e.amount),true)}</article></div>
+ ${s.adjust||s.gap?'<article><h2>오입금 정산　<small>수입·지출 합계 제외</small></h2>'+line('연간 오입금',s.adjust?.received||0)+line('연간 반환',s.adjust?.returned||0)+line('누적 차액 (입금 − 반환)',s.gap,true)+'</article>':''}`
 }
 const norm=v=>v.trim().normalize('NFC').replace(/\s+/g,' '),keyOf=o=>[o.traded_at.slice(0,19),o.direction,o.amount,o.balance_after].join('|');
 function parse(raw){
@@ -120,14 +123,38 @@ function matched(v,maps=db.maps){
  return ids.size===1?[...ids][0]:null
 }
 const kinds={expense:'지출',interest:'이자',other_income:'기타 수입',unmatched:'미확인',dues:'회비'};
-const choose=(x,empty=false)=>(empty?op('','멤버 선택',x):'')+members(x)+op('other_income','기타 수입',x)+op('interest','이자',x);
-function setClass(o,v,manual){o.member_id=db.members.some(m=>m.id===v)?v:null;o.classification=o.member_id?'dues':v||'unmatched';o.match_source=manual?'manual':'automatic'}
-function management(){return `<div class="bar switch" style="width:max-content">${btn('import','데이터 등록',tab==='import'?'on':'')+btn('ledger','입출금 내역',tab==='ledger'?'on':'')}</div>`+(tab==='import'?`<article><h2>은행 거래내역 붙여넣기</h2><p>2019년 1월부터 누적 내역을 복사하세요. 기존 내역과 겹쳐도 됩니다.</p><small>거래일시　구분　거래금액　거래 후 잔액　거래구분　내용　메모</small><textarea id="raw" aria-label="은행 거래내역" placeholder="엑셀에서 복사한 7개 열을 여기에 붙여넣으세요."></textarea><div class="bar">${btn('preview','분석 및 미리보기','primary')+btn('clear','입력 비우기')}</div></article><div id="preview"></div>`:`<article><div class="bar"><input type="date" aria-label="시작일" id="from" value="${filter.from||''}"> ~ <input type="date" aria-label="종료일" id="until" value="${filter.until||''}"><select aria-label="구분" id="type">${[['','전체'],['deposit','입금'],['withdrawal','출금'],['unmatched','미매핑']].map(([v,l])=>op(v,l,filter.type)).join('')}</select><select aria-label="멤버" id="person">${op('','모든 멤버','')+members(filter.person)}</select>${btn('reset','조건 초기화')}</div><div id="list"></div></article>`)}
+const choose=(x,empty=false)=>(empty?op('','멤버 선택',x):'')+members(x)+op('other_income','기타 수입',x)+op('interest','이자',x)+op('mistake','오입금',x);
+const refund='오입금 반환';
+function expenseName(e){return e.category&&e.category!==e.label?e.category+' · '+e.label:e.label}
+function txType(t){return t.category||(t.direction==='withdrawal'?'지출 기타':kinds[t.classification])}
+function typeList(){return [...new Set(['지출 기타','회식',...(db.cfg.expense_types||[]),...db.tx.filter(t=>t.amount<0).map(t=>t.category).filter(Boolean),refund])]}
+function typeSelect(i,x=''){return '<select required aria-label="지출 유형" data-exp="'+i+'" id="cat'+i+'">'+op('','지출 유형 선택',x)+typeList().map(t=>op(t,t,x)).join('')+'<option value="">＋ 유형 추가…</option></select>'}
+function checkType(n){n=norm(n);if(!n||n.length>30||n==='오입금'||n==='오입금 반환')throw Error('다른 유형명을 1~30자로 입력하세요.');return n}
+function setClass(o,v,manual){o.category=v==='mistake'?'오입금':'';if(v==='mistake'){v='other_income';manual=true}o.member_id=db.members.some(m=>m.id===v)?v:null;o.classification=o.member_id?'dues':v||'unmatched';o.match_source=manual?'manual':'automatic'}
+function management(){return `<div class="bar switch" style="width:max-content">${btn('import','데이터 등록',tab==='import'?'on':'')+btn('ledger','입출금 내역',tab==='ledger'?'on':'')}</div>`+(tab==='import'?`<article><h2>은행 거래내역 붙여넣기</h2><p>2019년 1월부터 누적 내역을 복사하세요. 기존 내역과 겹쳐도 됩니다.</p><small>거래일시　구분　거래금액　거래 후 잔액　거래구분　내용　메모</small><textarea id="raw" aria-label="은행 거래내역" placeholder="엑셀에서 복사한 7개 열을 여기에 붙여넣으세요."></textarea><div class="bar">${btn('preview','분석 및 미리보기','primary')+btn('clear','입력 비우기')}</div></article><div id="preview"></div>`:`<article><div class="bar"><input type="date" aria-label="시작일" id="from" value="${filter.from||''}"> ~ <input type="date" aria-label="종료일" id="until" value="${filter.until||''}"><select aria-label="구분" id="type">${[['','전체'],['deposit','입금'],['withdrawal','출금'],['unmatched','미매핑'],['mistake','오입금'],...typeList().map(t=>['cat:'+t,t])].map(([v,l])=>op(v,l,filter.type)).join('')}</select><select aria-label="멤버" id="person">${op('','모든 멤버','')+members(filter.person)}</select>${btn('reset','조건 초기화')}</div><div id="list"></div></article>`)}
 function ledger(){
  filter=Object.fromEntries(['from','until','type','person'].map(k=>[k,$(k).value]));let {from,until,type,person}=filter;
  if(from&&until&&from>until){$('list').textContent='시작일과 종료일을 확인하세요.';return}
- let a=db.tx.filter(t=>(!from||t.traded_at>=from)&&(!until||t.traded_at.slice(0,10)<=until)&&(!type||type===t.direction||type===t.classification)&&(!person||person===t.member_id));
- let bad=gaps(db.tx);$('list').innerHTML=(bad.length?'<div class="warn">전체 거래 잔액 불일치 '+bad.length+'건\n'+esc(bad.slice(0,5).join('\n'))+'</div>':'')+'<p>'+a.length+'건</p>'+table(['거래일시','구분','금액','잔액','거래구분','내용','메모','멤버 / 공개명','관리'],a.map(t=>`<tr><td>${t.traded_at.replace('T',' ')}</td><td>${kinds[t.classification]}</td><td class="num">${fmt(t.amount)}</td><td class="num">${fmt(t.balance_after)}</td><td>${esc(t.bank_category)}</td><td class="wrap">${esc(t.bank_content)}</td><td class="wrap">${esc(t.bank_memo)}</td><td>${esc(nameOf(t.member_id)||t.report_label)}</td><td>${btn('edit','수정','',t.id)+btn('delete','삭제','plain due',t.id)}</td></tr>`).join(''))
+ let a=db.tx.filter(t=>(!from||t.traded_at>=from)&&(!until||t.traded_at.slice(0,10)<=until)&&(!type||type===t.direction||type===t.classification||(type==='mistake'&&t.category==='오입금')||(type.startsWith('cat:')&&t.amount<0&&txType(t)===type.slice(4)))&&(!person||person===t.member_id));
+ let bad=gaps(db.tx);$('list').innerHTML=(bad.length?'<div class="warn">전체 거래 잔액 불일치 '+bad.length+'건\n'+esc(bad.slice(0,5).join('\n'))+'</div>':'')+'<p>'+a.length+'건</p>'+table(['거래일시','구분','금액','잔액','거래구분','내용','메모','멤버 / 공개명','관리'],a.map(t=>`<tr><td>${t.traded_at.replace('T',' ')}</td><td>${esc(txType(t))}</td><td class="num">${fmt(t.amount)}</td><td class="num">${fmt(t.balance_after)}</td><td>${esc(t.bank_category)}</td><td class="wrap">${esc(t.bank_content)}</td><td class="wrap">${esc(t.bank_memo)}</td><td>${esc(nameOf(t.member_id)||t.report_label)}</td><td>${btn('edit','수정','',t.id)+btn('delete','삭제','plain due',t.id)}</td></tr>`).join(''))
+}
+function refreshReview(){
+ if(!draft)return;
+ let left=0;
+ draft.a.forEach((t,i)=>{
+ const row=$('state'+i);if(!row?.parentElement)return;
+ const expense=t.amount<0,v=$(expense?'cat'+i:'v'+i).value;
+ const pending=!v,manual=expense||$('r'+i).value!=='auto';
+ if(expense)$('v'+i).disabled=v===refund;
+ else if(!nameOf(v)&&$('r'+i).value==='always')$('r'+i).value='once';
+ if(!expense)$('r'+i).disabled=!nameOf(v);
+ row.parentElement.className=pending?'review':manual?'done':'';
+ row.textContent=pending?(expense?'! 유형 선택':'! 입금 확인'):manual?'✓ 지정 완료':'자동 매칭';
+ if(pending)left++;
+ });
+ if($('pending'))$('pending').textContent=left?'직접 선택 필요 '+left+'건':draft.a.length?'분류 완료':'신규 거래 없음';
+ if($('jump'))$('jump').hidden=!left;
+ if($('commitBtn'))$('commitBtn').disabled=left>0;
 }
 function preview(){
  draft=null;$('preview').innerHTML='';let d=parse($('raw').value);let bad=[...d.conflicts,...gaps(db.tx.concat(d.a))];
@@ -135,15 +162,26 @@ function preview(){
  draft=d;d.bad=bad;
  $('preview').innerHTML=`<article><h2>신규 ${d.a.length}건　<small>입력 ${d.count}건 · 중복 제외 ${d.dups}건 · 매핑 필요 ${un}건</small></h2>
  ${bad.length?'<div class="warn">저장 보류 · 확인 필요 '+bad.length+'건\n'+esc(bad.join('\n'))+'</div>':'<p>잔액 연속성 정상</p>'}
- <small>미확인 입금은 멤버 또는 기타 수입을 선택하세요. 지출 공개명은 멤버 리포트에 표시됩니다. 비워 두면 ‘지출’로 표시됩니다.</small>
- ${table(['일시','내용','금액','잔액','멤버 / 공개명','적용 범위'],d.a.map((t,i)=>`<tr><td>${t.traded_at.replace('T',' ')}</td><td>${esc(t.bank_content)}</td><td class="num">${fmt(t.amount)}</td><td class="num">${fmt(t.balance_after)}</td>${t.amount<0?'<td><input id="v'+i+'" maxlength="60" aria-label="공개용 지출명" placeholder="공개용 지출명"></td><td>지출</td>':'<td><select aria-label="입금 분류" id="v'+i+'" data-pick="'+i+'">'+choose(t.member_id||(t.classification==='unmatched'?'':t.classification),true)+'</select></td><td><select aria-label="적용 범위" id="r'+i+'">'+(t.classification==='unmatched'?'':'<option value="auto">자동 분류</option>')+'<option value="once">이번만</option><option value="always">같은 명칭 계속</option></select></td>'}</tr>`).join(''))}
- ${!bad.length&&d.a.length?btn('commit','신규 거래 저장','primary'):''}</article>`;
+ <div class="row"><b id="pending" class="reviewhead"></b><button type="button" id="jump" data-act="jump">다음 미완료 건</button></div>
+ <small>오입금과 오입금 반환은 정산으로 분리됩니다. 지출 유형과 공개명은 멤버에게 보입니다.</small>
+ <div id="reviewGroups"></div>`;
+ const ordered=[];
+ d.a.forEach((t,i)=>{
+ let need=t.amount<0||t.classification==='unmatched';
+ let fields=t.amount<0?'<td>'+typeSelect(i)+'</td><td><input id="v'+i+'" maxlength="60" aria-label="지출 공개명" placeholder="공개명 (선택)"></td>':'<td><select required aria-label="입금 분류" id="v'+i+'" data-pick="'+i+'">'+choose(t.member_id||(need?'':t.classification),true)+'</select></td><td><select aria-label="적용 범위" id="r'+i+'">'+(need?'':'<option value="auto">자동 분류</option>')+'<option value="once">이번만</option><option value="always">같은 명칭 계속</option></select></td>';
+ ordered.push(`<tr><td id="state${i}"></td><td>${esc(t.bank_content)}</td><td class="num">${fmt(t.amount)}</td>${fields}<td>${t.traded_at.replace('T',' ')}</td><td class="num">${fmt(t.balance_after)}</td><td class="wrap">${esc(t.bank_memo)}</td></tr>`)
+ });
+ const grid=rows=>table(['상태','내용','금액','멤버 / 유형','적용 범위 / 공개명','일시','잔액','메모'],rows.join(''));
+ const outs=d.a.filter(t=>t.amount<0).length;
+ $('reviewGroups').innerHTML='<p><small>붙여넣기 순서 · 최초 자동 매칭 '+(d.a.length-un-outs)+'건 / 직접 분류 입금 '+un+'건 / 출금 '+outs+'건</small></p>'+grid(ordered)+
+ (!bad.length&&d.a.length?'<button id="commitBtn" type="button" data-act="commit" class="primary">신규 거래 저장</button>':'');
+ refreshReview();
  $('preview').scrollIntoView({block:'start'})
 }
 async function commit(){
- if(!draft||draft.bad.length)return;
+ if(!draft||draft.bad.length||!draft.a.length)return;
  let rules=new Map(),rows=draft.a.map((src,i)=>{
- let o={...src},v=$('v'+i).value.trim();if(o.amount<0){o.report_label=v;return o}
+ let o={...src},v=$('v'+i).value.trim();if(o.amount<0){o.category=$('cat'+i).value;if(!o.category)throw Error('지출 유형을 선택하세요.');o.report_label=o.category===refund?'':v;return o}
  if(!v)throw Error((o.bank_content||o.traded_at)+' 입금 분류를 선택하세요.');
  let mode=$('r'+i).value;if(mode==='auto'&&v!==(o.member_id||o.classification))throw Error('수정한 거래의 적용 범위를 선택하세요.');
  setClass(o,v,mode==='once');
@@ -157,6 +195,7 @@ function settings(){
  let ms=db.members;return `<article><h2>멤버 설정</h2><p>2019년 1월 시작　·　월회비 30,000원　·　최초 잔액 0원</p><div class="six">${range(Math.max(ms.length,6)).map(i=>'<input aria-label="멤버 '+(i+1)+'" maxlength="20" placeholder="멤버 '+(i+1)+' 이름" id="m'+i+'" value="'+esc(ms[i]?.name)+'">').join('')}</div><p>${btn('names','멤버 저장','primary')}</p><small>기존 이름 변경은 같은 멤버의 이름 정정에만 사용하세요. 기존 거래의 멤버 연결은 유지됩니다.</small></article>
  <article><h2>로그인 계정 연결</h2><p>Supabase Authentication에서 만든 계정을 확인한 뒤 본인 이름에 연결하세요. 관리자도 연결하면 개인 요약이 표시됩니다.</p>
  ${table(['이메일','권한','멤버','연결'],db.accounts.map(u=>`<tr><td>${esc(u.email)}</td><td>${u.role==='admin'?'관리자':u.role?'멤버':'미연결'}</td><td><select aria-label="계정 연결" id="u${u.id}">${op('','연결 없음',u.member)+members(u.member)}</select></td><td>${u.confirmed?btn('link','적용','',u.id):'이메일 미인증'}</td></tr>`).join(''))}</article>
+ <article><h2>지출 유형</h2><div class="types">${typeList().map(c=>'<span>'+esc(c)+'</span>').join('')}</div><div class="bar"><input id="newType" maxlength="30" aria-label="새 지출 유형" placeholder="새 지출 유형">${btn('newType','유형 추가','primary')}</div><p><small>거래 등록 중 추가한 유형도 거래 저장 후 다시 사용할 수 있습니다.</small></p></article>
  <article><h2>입금자 매핑</h2><p>멤버 이름과 이름 앞뒤의 월 표기를 자동 인식합니다. 예: 홍길동1-7월, 홍길동9월, 5월홍길동, 홍길동5-12, 홍길동(10월). 정확한 명칭이 우선이며, 후보가 여러 명이면 직접 확인합니다. 월 표기는 입금자 식별에만 사용합니다.</p>
  <div class="bar"><input id="alias" aria-label="입금자명" placeholder="예) 홍길도" maxlength="80"><select id="match" aria-label="매핑 방식"><option value="exact">완전 일치</option><option value="month_suffix">이름 + 납부월 자동 인식</option></select><select aria-label="실제 멤버" id="who">${members('')}</select><select id="scope" aria-label="반영 범위"><option value="future">앞으로 등록분</option><option value="all">과거 포함 전체</option></select>${btn('rule','규칙 저장','primary')}</div>
  ${table(['입금자명','실제 멤버','관리'],db.maps.map(o=>'<tr><td>'+esc(o.alias)+(o.match_type==='exact'?'':' (월 표기)')+'</td><td>'+esc(nameOf(o.member_id))+'</td><td>'+btn('loadmap','수정','',o.id)+btn('remove','삭제','plain due',o.id)+'</td></tr>').join(''))}</article>`
@@ -177,7 +216,7 @@ async function rule(alias,kind,v,scope,selected){
  }}
  if(confirm(alias+' → '+nameOf(v)+'\n신규 등록분 및 기존 '+changes.length+'건 적용\n'+[...impact].map(([id,n])=>nameOf(id)+' '+(n>0?'+':'')+won(n)).join('\n')+'\n다른 단발 지정 거래는 유지합니다.'))await save('save',{maps:[map],changes,rows:[]})
 }
-function edit(t){editId=t.id;modal('거래 수정',`<p>${day(t.traded_at)}　${esc(t.bank_content)}　${won(t.amount)}</p>${t.amount<0?'<label>리포트용 지출명<input maxlength="60" id="label" value="'+esc(t.report_label)+'"></label>':'<label>분류<select id="dest">'+choose(t.member_id||t.classification,true)+'</select></label><label>적용 범위<select id="how"><option value="once">이번 거래만</option><option value="future">이번 거래와 앞으로 등록하는 동일 명칭</option><option value="all">동일 명칭 전체 (단발 예외 유지)</option></select></label><small>기존 건을 유지하고 앞으로만 바꾸려면 설정에서 규칙을 수정하세요.</small>'}<p>${btn('update','수정 저장','primary')}</p>`)}
+function edit(t){editId=t.id;modal('거래 수정',`<p>${day(t.traded_at)}　${esc(t.bank_content)}　${won(t.amount)}</p>${t.amount<0?'<label>지출 유형'+typeSelect('Edit',t.category||'지출 기타')+'</label><label>리포트용 지출명<input maxlength="60" id="label" value="'+esc(t.report_label)+'"></label>':'<label>분류<select id="dest">'+choose(t.category==='오입금'?'mistake':t.member_id||t.classification,true)+'</select></label><label>적용 범위<select id="how"><option value="once">이번 거래만</option><option value="future">이번 거래와 앞으로 등록하는 동일 명칭</option><option value="all">동일 명칭 전체 (단발 예외 유지)</option></select></label><small>기존 건을 유지하고 앞으로만 바꾸려면 설정에서 규칙을 수정하세요.</small>'}<p>${btn('update','수정 저장','primary')}</p>`)}
 function picture(s,offset=0){
  const list=s.expenses.slice(offset,offset+36),h=1010+list.length*52,c=document.createElement('canvas');c.width=2160;c.height=h*2;
  let x=c.getContext('2d');x.scale(2,2);
@@ -192,8 +231,8 @@ function picture(s,offset=0){
  range(12).forEach(i=>{let l=320+i*62,v=cell(u,i,s);if(cash||v==='·'||v==='일부')text(v,l,y,22,navy,'center',55);else if(!v){x.strokeStyle='#db9e96';x.lineWidth=2;x.strokeRect(l-13,y-21,26,26)}else{box(l-15,y-23,30,30,navy);x.strokeStyle=w;x.lineWidth=3;x.beginPath();x.moveTo(l-9,y-9);x.lineTo(l-2,y-2);x.lineTo(l+9,y-16);x.stroke()}});box(40,y+18,1000,1,p)});
  text('월회비 '+won(s.fee)+'   ·   2019년 1월부터 '+year+'년 '+s.last+'월까지 누적',45,766,22);
  text('전년도 이월 '+won(s.carry)+'     연간 수입 '+won(sum(s.income,z=>z[1])),45,818,24);
- text('어디에 썼을까요?',45,893,30);text('총 '+won(sum(s.expenses,z=>z.amount)),1030,893,27,navy,'right');
- list.forEach((e,i)=>{let y=952+i*52;text(day(e.day).slice(5),45,y,22);text(e.label,160,y,24,ink,'left',620);text(won(e.amount),1030,y,24,ink,'right',220)});
+ if(s.adjust||s.gap)text('오입금 '+won(s.adjust?.received||0)+'   반환 '+won(s.adjust?.returned||0)+'   누적 차액 '+won(s.gap),45,850,20,navy);text('어디에 썼을까요?',45,893,30);text('총 '+won(sum(s.expenses,z=>z.amount)),1030,893,27,navy,'right');
+ list.forEach((e,i)=>{let y=952+i*52;text(day(e.day).slice(5),45,y,22);text(expenseName(e),160,y,24,ink,'left',620);text(won(e.amount),1030,y,24,ink,'right',220)});
  text('웃자 회비     '+(1+offset/36)+' / '+Math.max(1,Math.ceil(s.expenses.length/36)),1030,h-28,20,navy,'right');return c
 }
 function png(){
@@ -213,6 +252,11 @@ async function action(a,id){
  if(a==='mine'){let u=stats(db,year).people.find(o=>o.id===db.me);modal('내 납부 이력',`<p>${year}년 납부 ${won(u.total)} · 누적 ${won(u.paid)}</p><p>${paymentStatus(u.diff,db.cfg.monthly_fee)}　차액 ${won(Math.abs(u.diff))}</p>`+table(['실제 입금일','금액'],db.mine.filter(t=>t.day.startsWith(String(year))).map(t=>'<tr><td>'+day(t.day)+'</td><td class="num">'+won(t.amount)+'</td></tr>').join('')));return}
  if(!admin())return;
  if(a==='png')return png();
+ if(a==='jump'){
+ let choices=[...document.querySelectorAll('#preview .review td:nth-child(5) select')];
+ let el=choices.find(q=>Number(q.id.replace(/\D/g,''))>(draft.cursor??-1))||choices[0];
+ if(el){draft.cursor=Number(el.id.replace(/\D/g,''));el.focus({preventScroll:true});el.scrollIntoView({block:'center',inline:'nearest'})}return}
+ if(a==='newType'){let n=checkType($('newType').value);if(typeList().includes(n))throw Error('이미 등록된 유형입니다.');return save('expense_type',{name:n},'지출 유형 추가 완료')}
  if(a==='names'){
  let p=range(Math.max(6,db.members.length)).map(i=>({id:db.members[i]?.id||null,name:norm($('m'+i).value)}));
  if(p.some(o=>!o.name)||new Set(p.map(o=>o.name)).size!==p.length)throw Error('서로 다른 멤버 이름을 모두 입력하세요.');
@@ -226,10 +270,10 @@ async function action(a,id){
  if(a==='commit')await commit();
  if(a==='reset'){filter={};render()}
  let t=db.tx.find(o=>o.id===(a==='update'?editId:id));
- if(a==='edit')edit(t);
+ if(a==='edit'){edit(t);if(t.amount<0)$('label').disabled=t.category===refund;else $('how').disabled=!nameOf($('dest').value)}
  if(a==='update'){
- let change;if(t.amount<0)change={...t,report_label:$('label').value.trim()};
- else {let v=$('dest').value;if(!v)throw Error('분류를 지정하세요.');if($('how').value!=='once')return rule(t.bank_content,'exact',v,$('how').value,t.id);change=patch(t,v,true)}
+ let change;if(t.amount<0){let category=$('catEdit').value;if(!category)throw Error('지출 유형을 선택하세요.');change={...t,category,report_label:category===refund?'':$('label').value.trim()}}
+ else {let v=$('dest').value;if(!v)throw Error('분류를 지정하세요.');if(nameOf(v)&&$('how').value!=='once')return rule(t.bank_content,'exact',v,$('how').value,t.id);change=patch(t,v,true)}
  await save('save',{rows:[],changes:[change],maps:[]})}
  if(a==='delete'){let n=gaps(db.tx.filter(o=>o.id!==id)).length;if(confirm(day(t.traded_at)+' '+t.bank_content+' '+won(t.amount)+' 삭제\n삭제 후 잔액 불일치 '+n+'건입니다. 원본 거래가 삭제되며 재등록 시 다시 추가됩니다. 계속할까요?'))await save('delete',{id})}
 }
@@ -242,12 +286,22 @@ document.addEventListener('input',e=>{if(e.target.id==='raw'){draft=null;$('prev
 document.addEventListener('change',e=>{
  let k=e.target.id;if(k==='year'){year=+e.target.value;render()}
  if(['from','until','type','person'].includes(k))ledger();
+ if(e.target.dataset.exp!==undefined){
+ const el=e.target;
+ if(el.selectedIndex===el.options.length-1){
+ let ask=prompt('추가할 지출 유형을 입력하세요. 거래와 함께 저장됩니다.');el.selectedIndex=0;
+ if(ask!==null)try{let n=checkType(ask);document.querySelectorAll('select[data-exp]').forEach(q=>{if(![...q.options].some(o=>o.value===n))q.add(new Option(n,n),q.options.length-1)});el.value=n}catch(err){alert(err.message)}
+ }
+ if(k==='catEdit')$('label').disabled=el.value===refund
+ }
+ if(k==='dest'){$('how').disabled=!nameOf(e.target.value);if($('how').disabled)$('how').value='once'}
  if(e.target.dataset.pick!==undefined)$('r'+e.target.dataset.pick).value='once';
  if(draft&&/^r\d+$/.test(k)&&e.target.value==='always'){
  let i=+k.slice(1),src=draft.a[i],v=$('v'+i).value;
- if(!nameOf(v)||!norm(src.bank_content)){e.target.value='once';note('멤버와 입금자명이 있는 경우만 계속 적용할 수 있습니다.');return}
+ if(!nameOf(v)||!norm(src.bank_content)){e.target.value='once';refreshReview();note('멤버와 입금자명이 있는 경우만 계속 적용할 수 있습니다.');return}
  draft.a.forEach((o,j)=>{if(j!==i&&o.amount>0&&o.classification!=='interest'&&norm(o.bank_content)===norm(src.bank_content)&&(!$('v'+j).value||$('r'+j).value==='auto')){$('v'+j).value=v;$('r'+j).value='always'}})
  }
+ if(draft&&e.target.closest('#preview')){let pos=k.match(/^(?:v|cat|r)(\d+)$/);if(pos)draft.cursor=Number(pos[1]);refreshReview()}
 });
 login();
 </script></body></html>
